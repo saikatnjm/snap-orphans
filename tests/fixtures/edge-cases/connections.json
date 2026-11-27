@@ -1,0 +1,102 @@
+{
+ "established": [],
+ "plugs": [
+  {
+   "attrs": {
+    "content": "themes",
+    "default-provider": "theme-pack",
+    "target": "$SNAP/themes"
+   },
+   "connections": [
+    {
+     "slot": "themes",
+     "snap": "theme-pack"
+    }
+   ],
+   "interface": "content",
+   "plug": "themes",
+   "snap": "gnome-3-28-1804"
+  },
+  {
+   "attrs": {
+    "content": "wine-runtime",
+    "default-provider": "wine-platform-runtime-core22",
+    "target": "$SNAP/wine-runtime"
+   },
+   "interface": "content",
+   "plug": "wine-runtime",
+   "snap": "winegame"
+  },
+  {
+   "attrs": {
+    "content": "wine-7-devel",
+    "target": "$SNAP/wine-7-devel"
+   },
+   "interface": "content",
+   "plug": "wine-7-devel",
+   "snap": "lutris-ish"
+  }
+ ],
+ "slots": [
+  {
+   "attrs": {
+    "content": "gnome-3-28-1804"
+   },
+   "interface": "content",
+   "slot": "gnome-3-28-1804",
+   "snap": "gnome-3-28-1804"
+  },
+  {
+   "attrs": {
+    "content": "themes"
+   },
+   "connections": [
+    {
+     "plug": "themes",
+     "snap": "gnome-3-28-1804"
+    }
+   ],
+   "interface": "content",
+   "slot": "themes",
+   "snap": "theme-pack"
+  },
+  {
+   "attrs": {
+    "content": "wine-runtime"
+   },
+   "interface": "content",
+   "slot": "wine-runtime",
+   "snap": "wine-platform-runtime-core22"
+  },
+  {
+   "attrs": {
+    "content": "wine-7-devel"
+   },
+   "interface": "content",
+   "slot": "wine-7-devel",
+   "snap": "wine-platform-7-devel-core22"
+  },
+  {
+   "attrs": {},
+   "interface": "cups",
+   "slot": "printer",
+   "snap": "printer-app"
+  },
+  {
+   "attrs": {
+    "content": "install-runtime-dependency"
+   },
+   "interface": "content",
+   "slot": "install-runtime-dependency",
+   "snap": "printer-app"
+  },
+  {
+   "attrs": {
+    "content": "ffmpeg-2404"
+   },
+   "interface": "content",
+   "slot": "ffmpeg-2404",
+   "snap": "ffmpeg-2404"
+  }
+ ]
+}

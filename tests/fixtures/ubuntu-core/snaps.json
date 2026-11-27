@@ -1,0 +1,102 @@
+[
+ {
+  "confinement": "strict",
+  "installed-size": 34000000,
+  "name": "snapd",
+  "revision": "100",
+  "status": "active",
+  "type": "snapd",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 300000000,
+  "name": "pc-kernel",
+  "revision": "2000",
+  "status": "active",
+  "type": "kernel",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 299000000,
+  "name": "pc-kernel",
+  "revision": "1990",
+  "status": "installed",
+  "type": "kernel",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 10000000,
+  "name": "pc",
+  "revision": "150",
+  "status": "active",
+  "type": "gadget",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 77600000,
+  "name": "core22",
+  "revision": "2045",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 77500000,
+  "name": "core22",
+  "revision": "2010",
+  "status": "installed",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 70000000,
+  "name": "core24",
+  "revision": "1196",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "daemon": "simple",
+    "name": "myappd",
+    "snap": "myapp"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 20000000,
+  "name": "myapp",
+  "revision": "12",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 19000000,
+  "name": "myapp",
+  "revision": "11",
+  "status": "installed",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 50000000,
+  "name": "unused-runtime",
+  "revision": "1",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ }
+]

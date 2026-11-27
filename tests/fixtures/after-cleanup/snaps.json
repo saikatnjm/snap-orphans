@@ -1,0 +1,212 @@
+[
+ {
+  "confinement": "strict",
+  "installed-size": 34000000,
+  "name": "snapd",
+  "revision": "24792",
+  "status": "active",
+  "type": "snapd",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 4000,
+  "name": "bare",
+  "revision": "5",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 58200000,
+  "name": "core18",
+  "revision": "2855",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 66900000,
+  "name": "core20",
+  "revision": "2599",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 77600000,
+  "name": "core22",
+  "revision": "2045",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 70000000,
+  "name": "core24",
+  "revision": "1196",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "postman",
+    "snap": "postman"
+   }
+  ],
+  "base": "core18",
+  "confinement": "strict",
+  "installed-size": 182900000,
+  "name": "postman",
+  "revision": "360",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "code",
+    "snap": "code"
+   },
+   {
+    "name": "url-handler",
+    "snap": "code"
+   }
+  ],
+  "base": "core20",
+  "confinement": "strict",
+  "installed-size": 607100000,
+  "name": "code",
+  "revision": "281",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "brave",
+    "snap": "brave"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 242200000,
+  "name": "brave",
+  "revision": "713",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "vlc",
+    "snap": "vlc"
+   }
+  ],
+  "base": "core24",
+  "confinement": "strict",
+  "installed-size": 277600000,
+  "name": "vlc",
+  "revision": "4472",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "snap-store",
+    "snap": "snap-store"
+   }
+  ],
+  "base": "core24",
+  "confinement": "strict",
+  "installed-size": 12400000,
+  "name": "snap-store",
+  "revision": "1509",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "firmware-updater",
+    "snap": "firmware-updater"
+   }
+  ],
+  "base": "core24",
+  "confinement": "strict",
+  "installed-size": 13300000,
+  "name": "firmware-updater",
+  "revision": "262",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "bare",
+  "confinement": "strict",
+  "installed-size": 96100000,
+  "name": "gtk-common-themes",
+  "revision": "1535",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 557300000,
+  "name": "gnome-42-2204",
+  "revision": "263",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core24",
+  "confinement": "strict",
+  "installed-size": 646000000,
+  "name": "gnome-46-2404",
+  "revision": "184",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "component-monitor",
+    "snap": "mesa-2404"
+   }
+  ],
+  "base": "core24",
+  "confinement": "strict",
+  "installed-size": 421500000,
+  "name": "mesa-2404",
+  "revision": "1839",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core24",
+  "confinement": "strict",
+  "installed-size": 1744200000,
+  "name": "kf6-core24",
+  "revision": "69",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ }
+]

@@ -1,0 +1,9388 @@
+{
+ "established": [
+  {
+   "interface": "audio-playback",
+   "plug": {
+    "plug": "audio-playback",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "audio-playback",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "audio-record",
+   "plug": {
+    "plug": "audio-record",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "audio-record",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "bluez",
+   "plug": {
+    "plug": "bluez",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "bluez",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "browser-support",
+   "plug": {
+    "plug": "browser-sandbox",
+    "snap": "brave"
+   },
+   "plug-attrs": {
+    "allow-sandbox": true
+   },
+   "slot": {
+    "slot": "browser-support",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "camera",
+   "plug": {
+    "plug": "camera",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "camera",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "cups-control",
+   "plug": {
+    "plug": "cups-control",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "cups-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "brave"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gnome-42-2204",
+    "snap": "brave"
+   },
+   "plug-attrs": {
+    "content": "gnome-42-2204",
+    "default-provider": "gnome-42-2204",
+    "target": "$SNAP/gnome-platform"
+   },
+   "slot": {
+    "slot": "gnome-42-2204",
+    "snap": "gnome-42-2204"
+   },
+   "slot-attrs": {
+    "content": "gnome-42-2204",
+    "read": [
+     "/"
+    ]
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "brave"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "hardware-observe",
+   "plug": {
+    "plug": "hardware-observe",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "hardware-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "home",
+   "plug": {
+    "plug": "home",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "home",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "brave"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "joystick",
+   "plug": {
+    "plug": "joystick",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "joystick",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network-bind",
+   "plug": {
+    "plug": "network-bind",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "network-bind",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "pulseaudio",
+   "plug": {
+    "plug": "pulseaudio",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "pulseaudio",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "removable-media",
+   "plug": {
+    "plug": "removable-media",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "removable-media",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "screen-inhibit-control",
+   "plug": {
+    "plug": "screen-inhibit-control",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "screen-inhibit-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "brave"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "system-packages-doc",
+   "plug": {
+    "plug": "system-packages-doc",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "system-packages-doc",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "u2f-devices",
+   "plug": {
+    "plug": "u2f-devices",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "u2f-devices",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "unity7",
+   "plug": {
+    "plug": "unity7",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "unity7",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "upower-observe",
+   "plug": {
+    "plug": "upower-observe",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "upower-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "brave"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "avahi-control",
+   "plug": {
+    "plug": "avahi-control",
+    "snap": "cups"
+   },
+   "slot": {
+    "slot": "avahi-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "cups-control",
+   "plug": {
+    "plug": "cups-host",
+    "snap": "cups"
+   },
+   "slot": {
+    "slot": "cups-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "system-files",
+   "plug": {
+    "plug": "etc-cups",
+    "snap": "cups"
+   },
+   "plug-attrs": {
+    "read": [
+     "/etc/cups"
+    ]
+   },
+   "slot": {
+    "slot": "system-files",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "home",
+   "plug": {
+    "plug": "home",
+    "snap": "cups"
+   },
+   "slot": {
+    "slot": "home",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "cups"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network-bind",
+   "plug": {
+    "plug": "network-bind",
+    "snap": "cups"
+   },
+   "slot": {
+    "slot": "network-bind",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network-manager-observe",
+   "plug": {
+    "plug": "network-manager-observe",
+    "snap": "cups"
+   },
+   "slot": {
+    "slot": "network-manager-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "raw-usb",
+   "plug": {
+    "plug": "raw-usb",
+    "snap": "cups"
+   },
+   "slot": {
+    "slot": "raw-usb",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "desktop-security-center"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gnome-46-2404",
+    "snap": "desktop-security-center"
+   },
+   "plug-attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "slot": {
+    "slot": "gnome-46-2404",
+    "snap": "gnome-46-2404"
+   },
+   "slot-attrs": {
+    "content": "gnome-46-2404",
+    "read": [
+     "/"
+    ]
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gpu-2404",
+    "snap": "desktop-security-center"
+   },
+   "plug-attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "slot": {
+    "slot": "gpu-2404",
+    "snap": "mesa-2404"
+   },
+   "slot-attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "desktop-security-center"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "desktop-security-center"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "removable-media",
+   "plug": {
+    "plug": "removable-media",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "removable-media",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "snap-fde-control",
+   "plug": {
+    "plug": "snap-fde-control",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "snap-fde-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "snapd-control",
+   "plug": {
+    "plug": "snapd-control",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "snapd-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "desktop-security-center"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "system-observe",
+   "plug": {
+    "plug": "system-observe",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "system-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "ubuntu-pro-control",
+   "plug": {
+    "plug": "ubuntu-pro-control",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "ubuntu-pro-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "desktop-security-center"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "firmware-updater"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "firmware-updater-support",
+   "plug": {
+    "plug": "firmware-updater-support",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "firmware-updater-support",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "fwupd",
+   "plug": {
+    "plug": "fwupd",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "fwupd",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gnome-46-2404",
+    "snap": "firmware-updater"
+   },
+   "plug-attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "slot": {
+    "slot": "gnome-46-2404",
+    "snap": "gnome-46-2404"
+   },
+   "slot-attrs": {
+    "content": "gnome-46-2404",
+    "read": [
+     "/"
+    ]
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gpu-2404",
+    "snap": "firmware-updater"
+   },
+   "plug-attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "slot": {
+    "slot": "gpu-2404",
+    "snap": "mesa-2404"
+   },
+   "slot-attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "firmware-updater"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "firmware-updater"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "shutdown",
+   "plug": {
+    "plug": "shutdown",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "shutdown",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "firmware-updater"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "udisks2",
+   "plug": {
+    "plug": "udisks2",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "udisks2",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "upower-observe",
+   "plug": {
+    "plug": "upower-observe",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "upower-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "firmware-updater"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "hardware-observe",
+   "plug": {
+    "plug": "hardware-observe",
+    "snap": "hwctl"
+   },
+   "slot": {
+    "slot": "hardware-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "kernel-module-observe",
+   "plug": {
+    "plug": "kernel-module-observe",
+    "snap": "hwctl"
+   },
+   "slot": {
+    "slot": "kernel-module-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "hwctl"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network-bind",
+   "plug": {
+    "plug": "network-bind",
+    "snap": "hwctl"
+   },
+   "slot": {
+    "slot": "network-bind",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "system-observe",
+   "plug": {
+    "plug": "system-observe",
+    "snap": "hwctl"
+   },
+   "slot": {
+    "slot": "system-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "audio-playback",
+   "plug": {
+    "plug": "audio-playback",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "audio-playback",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "browser-support",
+   "plug": {
+    "plug": "browser-sandbox",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "allow-sandbox": true
+   },
+   "slot": {
+    "slot": "browser-support",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "camera",
+   "plug": {
+    "plug": "camera",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "camera",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "chromium-ffmpeg-git-2026-10-02",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "content": "chromium-ffmpeg-git-2026-10-02",
+    "default-provider": "chromium-ffmpeg",
+    "target": "$SNAP"
+   },
+   "slot": {
+    "slot": "chromium-ffmpeg-git-2026-10-02",
+    "snap": "chromium-ffmpeg"
+   },
+   "slot-attrs": {
+    "content": "chromium-ffmpeg-git-2026-10-02",
+    "source": {
+     "read": [
+      "$SNAP/chromium-ffmpeg-git-2026-10-02/chromium-ffmpeg"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gnome-46-2404",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "slot": {
+    "slot": "gnome-46-2404",
+    "snap": "gnome-46-2404"
+   },
+   "slot-attrs": {
+    "content": "gnome-46-2404",
+    "read": [
+     "/"
+    ]
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gpu-2404",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "slot": {
+    "slot": "gpu-2404",
+    "snap": "mesa-2404"
+   },
+   "slot-attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "home",
+   "plug": {
+    "plug": "home",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "home",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "pulseaudio",
+   "plug": {
+    "plug": "pulseaudio",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "pulseaudio",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "removable-media",
+   "plug": {
+    "plug": "removable-media",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "removable-media",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "screen-inhibit-control",
+   "plug": {
+    "plug": "screen-inhibit-control",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "screen-inhibit-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "opera"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "u2f-devices",
+   "plug": {
+    "plug": "u2f-devices",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "u2f-devices",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "unity7",
+   "plug": {
+    "plug": "unity7",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "unity7",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "upower-observe",
+   "plug": {
+    "plug": "upower-observe",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "upower-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "opera"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "browser-support",
+   "plug": {
+    "plug": "browser-support",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "browser-support",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "home",
+   "plug": {
+    "plug": "home",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "home",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "unity7",
+   "plug": {
+    "plug": "unity7",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "unity7",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "postman"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "audio-playback",
+   "plug": {
+    "plug": "audio-playback",
+    "snap": "prompting-client"
+   },
+   "slot": {
+    "slot": "audio-playback",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "prompting-client"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "prompting-client"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gnome-46-2404",
+    "snap": "prompting-client"
+   },
+   "plug-attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "slot": {
+    "slot": "gnome-46-2404",
+    "snap": "gnome-46-2404"
+   },
+   "slot-attrs": {
+    "content": "gnome-46-2404",
+    "read": [
+     "/"
+    ]
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gpu-2404",
+    "snap": "prompting-client"
+   },
+   "plug-attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "slot": {
+    "slot": "gpu-2404",
+    "snap": "mesa-2404"
+   },
+   "slot-attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "prompting-client"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "prompting-client"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "home",
+   "plug": {
+    "plug": "home",
+    "snap": "prompting-client"
+   },
+   "slot": {
+    "slot": "home",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "prompting-client"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "prompting-client"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "snap-interfaces-requests-control",
+   "plug": {
+    "plug": "snap-interfaces-requests-control",
+    "snap": "prompting-client"
+   },
+   "plug-attrs": {
+    "handler-service": "daemon"
+   },
+   "slot": {
+    "slot": "snap-interfaces-requests-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "prompting-client"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "prompting-client"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "prompting-client"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "qbittorrent-arnatious"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "home",
+   "plug": {
+    "plug": "home",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "home",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "qbittorrent-arnatious"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network-bind",
+   "plug": {
+    "plug": "network-bind",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "network-bind",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network-status",
+   "plug": {
+    "plug": "network-status",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "network-status",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "qbittorrent-arnatious"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "unity7",
+   "plug": {
+    "plug": "unity7",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "unity7",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "qbittorrent-arnatious"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "appstream-metadata",
+   "plug": {
+    "plug": "appstream-metadata",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "appstream-metadata",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "snap-store"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-launch",
+   "plug": {
+    "plug": "desktop-launch",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "desktop-launch",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gnome-46-2404",
+    "snap": "snap-store"
+   },
+   "plug-attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "slot": {
+    "slot": "gnome-46-2404",
+    "snap": "gnome-46-2404"
+   },
+   "slot-attrs": {
+    "content": "gnome-46-2404",
+    "read": [
+     "/"
+    ]
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gpu-2404",
+    "snap": "snap-store"
+   },
+   "plug-attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "slot": {
+    "slot": "gpu-2404",
+    "snap": "mesa-2404"
+   },
+   "slot-attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "snap-store"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "snap-store"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "packagekit-control",
+   "plug": {
+    "plug": "packagekit-control",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "packagekit-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "snapd-control",
+   "plug": {
+    "plug": "snapd-control",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "snapd-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "snap-store"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "ubuntu-drivers-observe",
+   "plug": {
+    "plug": "ubuntu-drivers-observe",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "ubuntu-drivers-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "snap-store"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "snapd-desktop-integration"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-launch",
+   "plug": {
+    "plug": "desktop-launch",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "desktop-launch",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gnome-46-2404",
+    "snap": "snapd-desktop-integration"
+   },
+   "plug-attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "slot": {
+    "slot": "gnome-46-2404",
+    "snap": "gnome-46-2404"
+   },
+   "slot-attrs": {
+    "content": "gnome-46-2404",
+    "read": [
+     "/"
+    ]
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gpu-2404",
+    "snap": "snapd-desktop-integration"
+   },
+   "plug-attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "slot": {
+    "slot": "gpu-2404",
+    "snap": "mesa-2404"
+   },
+   "slot-attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   }
+  },
+  {
+   "interface": "gsettings",
+   "plug": {
+    "plug": "gsettings",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "gsettings",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "snapd-desktop-integration"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "snapd-desktop-integration"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "login-session-observe",
+   "plug": {
+    "plug": "login-session-observe",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "login-session-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "system-files",
+   "plug": {
+    "plug": "snap",
+    "snap": "snapd-desktop-integration"
+   },
+   "plug-attrs": {
+    "read": [
+     "/snap"
+    ]
+   },
+   "slot": {
+    "slot": "system-files",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "snap-refresh-observe",
+   "plug": {
+    "plug": "snap-refresh-observe",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "snap-refresh-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "snap-themes-control",
+   "plug": {
+    "plug": "snap-themes-control",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "snap-themes-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "snapd-desktop-integration"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "unity7",
+   "plug": {
+    "plug": "unity7",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "unity7",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "snapd-desktop-integration"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "audio-playback",
+   "plug": {
+    "plug": "audio-playback",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "audio-playback",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "audio-record",
+   "plug": {
+    "plug": "audio-record",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "audio-record",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "avahi-observe",
+   "plug": {
+    "plug": "avahi-observe",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "avahi-observe",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "camera",
+   "plug": {
+    "plug": "camera",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "camera",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop",
+   "plug": {
+    "plug": "desktop",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "mount-host-font-cache": false
+   },
+   "slot": {
+    "slot": "desktop",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "desktop-legacy",
+   "plug": {
+    "plug": "desktop-legacy",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "desktop-legacy",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "personal-files",
+   "plug": {
+    "plug": "dot-config-aacs",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "read": [
+     "$HOME/.config/aacs"
+    ]
+   },
+   "slot": {
+    "slot": "personal-files",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "dvb",
+   "plug": {
+    "plug": "dvb",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "dvb",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gpu-2404",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "slot": {
+    "slot": "gpu-2404",
+    "snap": "mesa-2404"
+   },
+   "slot-attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-2-themes",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "content": "gtk-2-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-2-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-2-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/gtk2/Adwaita",
+      "$SNAP/share/gtk2/Adwaita-dark",
+      "$SNAP/share/gtk2/HighContrast",
+      "$SNAP/share/gtk2/Ambiance",
+      "$SNAP/share/gtk2/Radiance",
+      "$SNAP/share/gtk2/Arc",
+      "$SNAP/share/gtk2/Arc-Dark",
+      "$SNAP/share/gtk2/Arc-Darker",
+      "$SNAP/share/gtk2/Breeze",
+      "$SNAP/share/gtk2/Breeze-Dark",
+      "$SNAP/share/gtk2/Yaru",
+      "$SNAP/share/gtk2/Yaru-bark",
+      "$SNAP/share/gtk2/Yaru-blue",
+      "$SNAP/share/gtk2/Yaru-magenta",
+      "$SNAP/share/gtk2/Yaru-olive",
+      "$SNAP/share/gtk2/Yaru-prussiangreen",
+      "$SNAP/share/gtk2/Yaru-purple",
+      "$SNAP/share/gtk2/Yaru-red",
+      "$SNAP/share/gtk2/Yaru-sage",
+      "$SNAP/share/gtk2/Yaru-viridian",
+      "$SNAP/share/gtk2/Yaru-dark",
+      "$SNAP/share/gtk2/Yaru-bark-dark",
+      "$SNAP/share/gtk2/Yaru-blue-dark",
+      "$SNAP/share/gtk2/Yaru-magenta-dark",
+      "$SNAP/share/gtk2/Yaru-olive-dark",
+      "$SNAP/share/gtk2/Yaru-prussiangreen-dark",
+      "$SNAP/share/gtk2/Yaru-purple-dark",
+      "$SNAP/share/gtk2/Yaru-red-dark",
+      "$SNAP/share/gtk2/Yaru-sage-dark",
+      "$SNAP/share/gtk2/Yaru-viridian-dark",
+      "$SNAP/share/gtk2/elementary",
+      "$SNAP/share/gtk2/Ambiant-MATE",
+      "$SNAP/share/gtk2/Ambiant-MATE-Dark",
+      "$SNAP/share/gtk2/Radiant-MATE",
+      "$SNAP/share/gtk2/Yaru-MATE-light",
+      "$SNAP/share/gtk2/Yaru-MATE-dark",
+      "$SNAP/share/gtk2/Yaru-mate",
+      "$SNAP/share/gtk2/Yaru-mate-dark",
+      "$SNAP/share/gtk2/Matcha-aliz",
+      "$SNAP/share/gtk2/Matcha-azul",
+      "$SNAP/share/gtk2/Matcha-dark-aliz",
+      "$SNAP/share/gtk2/Matcha-dark-azul",
+      "$SNAP/share/gtk2/Matcha-dark-sea",
+      "$SNAP/share/gtk2/Matcha-sea",
+      "$SNAP/share/gtk2/Greybird",
+      "$SNAP/share/gtk2/Greybird-dark",
+      "$SNAP/share/gtk2/Materia-compact",
+      "$SNAP/share/gtk2/Materia-dark-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "gtk-3-themes",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "slot": {
+    "slot": "gtk-3-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "home",
+   "plug": {
+    "plug": "home",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "home",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "icon-themes",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "slot": {
+    "slot": "icon-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "kf6-core24",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "content": "kf6-core24-all",
+    "default-provider": "kf6-core24",
+    "target": "$SNAP/kf6"
+   },
+   "slot": {
+    "slot": "kf6-core24-slot",
+    "snap": "kf6-core24"
+   },
+   "slot-attrs": {
+    "content": "kf6-core24-all",
+    "read": [
+     "."
+    ]
+   }
+  },
+  {
+   "interface": "media-control",
+   "plug": {
+    "plug": "media-control",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "media-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network",
+   "plug": {
+    "plug": "network",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "network",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "network-bind",
+   "plug": {
+    "plug": "network-bind",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "network-bind",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "opengl",
+   "plug": {
+    "plug": "opengl",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "opengl",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "optical-drive",
+   "plug": {
+    "plug": "optical-drive",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "optical-drive",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "removable-media",
+   "plug": {
+    "plug": "removable-media",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "removable-media",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "screen-inhibit-control",
+   "plug": {
+    "plug": "screen-inhibit-control",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "screen-inhibit-control",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "content",
+   "plug": {
+    "plug": "sound-themes",
+    "snap": "vlc"
+   },
+   "plug-attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "slot": {
+    "slot": "sound-themes",
+    "snap": "gtk-common-themes"
+   },
+   "slot-attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   }
+  },
+  {
+   "interface": "unity7",
+   "plug": {
+    "plug": "unity7",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "unity7",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "wayland",
+   "plug": {
+    "plug": "wayland",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "wayland",
+    "snap": "snapd"
+   }
+  },
+  {
+   "interface": "x11",
+   "plug": {
+    "plug": "x11",
+    "snap": "vlc"
+   },
+   "slot": {
+    "slot": "x11",
+    "snap": "snapd"
+   }
+  }
+ ],
+ "plugs": [
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "audio-playback",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "audio-playback",
+   "plug": "audio-playback",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "audio-record",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "audio-record",
+   "plug": "audio-record",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "bluez",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "bluez",
+   "plug": "bluez",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "attrs": {
+    "allow-sandbox": true
+   },
+   "connections": [
+    {
+     "slot": "browser-support",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "browser-support",
+   "plug": "browser-sandbox",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "camera",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "camera",
+   "plug": "camera",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "cups-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "cups-control",
+   "plug": "cups-control",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "attrs": {
+    "content": "gnome-42-2204",
+    "default-provider": "gnome-42-2204",
+    "target": "$SNAP/gnome-platform"
+   },
+   "connections": [
+    {
+     "slot": "gnome-42-2204",
+     "snap": "gnome-42-2204"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-42-2204",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "hardware-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "hardware-observe",
+   "plug": "hardware-observe",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "home",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "home",
+   "plug": "home",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "joystick",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "joystick",
+   "plug": "joystick",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "interface": "mount-observe",
+   "plug": "mount-observe",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "network-bind",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network-bind",
+   "plug": "network-bind",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "interface": "network-manager",
+   "plug": "network-manager",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "interface": "password-manager-service",
+   "plug": "password-manager-service",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "pulseaudio",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "pulseaudio",
+   "plug": "pulseaudio",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "interface": "raw-usb",
+   "plug": "raw-usb",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "removable-media",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "removable-media",
+   "plug": "removable-media",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "screen-inhibit-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "screen-inhibit-control",
+   "plug": "screen-inhibit-control",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "system-packages-doc",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "system-packages-doc",
+   "plug": "system-packages-doc",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "u2f-devices",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "u2f-devices",
+   "plug": "u2f-devices",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "unity7",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "unity7",
+   "plug": "unity7",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "upower-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "upower-observe",
+   "plug": "upower-observe",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "brave"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "brave"
+  },
+  {
+   "apps": [
+    "cups-browsed",
+    "ippeveprinter",
+    "lpstat",
+    "ipptool",
+    "driverless",
+    "ippfind",
+    "cupsd",
+    "lpadmin"
+   ],
+   "connections": [
+    {
+     "slot": "avahi-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "avahi-control",
+   "plug": "avahi-control",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "lpoptions",
+    "cupsdisable",
+    "lpc",
+    "lpq",
+    "cupsaccept",
+    "lpinfo",
+    "lpr",
+    "lp",
+    "cupsreject",
+    "lpstat",
+    "cupsctl",
+    "cupsd",
+    "cupsenable",
+    "accept",
+    "reject",
+    "cancel",
+    "lprm",
+    "lpadmin"
+   ],
+   "connections": [
+    {
+     "slot": "cups-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "cups-control",
+   "plug": "cups-host",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "gs",
+    "cupsd"
+   ],
+   "attrs": {
+    "read": [
+     "/etc/cups"
+    ]
+   },
+   "connections": [
+    {
+     "slot": "system-files",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "system-files",
+   "plug": "etc-cups",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "ippeveprinter",
+    "lpr",
+    "cupsfilter",
+    "cupstestppd",
+    "lpoptions",
+    "lp",
+    "ipptool",
+    "gs",
+    "lpadmin"
+   ],
+   "connections": [
+    {
+     "slot": "home",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "home",
+   "plug": "home",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "lpr",
+    "ippfind",
+    "cancel",
+    "ippeveprinter",
+    "lpinfo",
+    "lprm",
+    "lpadmin",
+    "lpoptions",
+    "cupsdisable",
+    "accept",
+    "cups-browsed",
+    "cupsreject",
+    "cupsctl",
+    "cupstestppd",
+    "cupsd",
+    "lp",
+    "cupsenable",
+    "reject",
+    "cupsaccept",
+    "lpstat",
+    "driverless",
+    "cupsfilter",
+    "lpc",
+    "lpq",
+    "ipptool"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "cupsd",
+    "cups-browsed",
+    "ippeveprinter"
+   ],
+   "connections": [
+    {
+     "slot": "network-bind",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network-bind",
+   "plug": "network-bind",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "cups-browsed"
+   ],
+   "connections": [
+    {
+     "slot": "network-manager-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network-manager-observe",
+   "plug": "network-manager-observe",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "ippeveprinter",
+    "cupsd"
+   ],
+   "connections": [
+    {
+     "slot": "raw-usb",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "raw-usb",
+   "plug": "raw-usb",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "removable-media",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "removable-media",
+   "plug": "removable-media",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "snap-fde-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "snap-fde-control",
+   "plug": "snap-fde-control",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "snapd-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "snapd-control",
+   "plug": "snapd-control",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "system-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "system-observe",
+   "plug": "system-observe",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "ubuntu-pro-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "ubuntu-pro-control",
+   "plug": "ubuntu-pro-control",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "desktop-security-center"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "desktop-security-center"
+  },
+  {
+   "apps": [
+    "firmware-notifier",
+    "firmware-updater",
+    "firmware-updater-app"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app",
+    "firmware-notifier",
+    "firmware-updater"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app"
+   ],
+   "connections": [
+    {
+     "slot": "firmware-updater-support",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "firmware-updater-support",
+   "plug": "firmware-updater-support",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-notifier",
+    "firmware-updater-app"
+   ],
+   "connections": [
+    {
+     "slot": "fwupd",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "fwupd",
+   "plug": "fwupd",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater",
+    "firmware-updater-app",
+    "firmware-notifier"
+   ],
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app",
+    "firmware-notifier",
+    "firmware-updater"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater",
+    "firmware-updater-app",
+    "firmware-notifier"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app",
+    "firmware-notifier",
+    "firmware-updater"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app",
+    "firmware-notifier",
+    "firmware-updater"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-notifier",
+    "firmware-updater",
+    "firmware-updater-app"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app"
+   ],
+   "connections": [
+    {
+     "slot": "shutdown",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "shutdown",
+   "plug": "shutdown",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app",
+    "firmware-notifier",
+    "firmware-updater"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app"
+   ],
+   "connections": [
+    {
+     "slot": "udisks2",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "udisks2",
+   "plug": "udisks2",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app",
+    "firmware-notifier"
+   ],
+   "connections": [
+    {
+     "slot": "upower-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "upower-observe",
+   "plug": "upower-observe",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater-app",
+    "firmware-notifier",
+    "firmware-updater"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "firmware-updater",
+    "firmware-updater-app",
+    "firmware-notifier"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "firmware-updater"
+  },
+  {
+   "apps": [
+    "hwctl-daemon"
+   ],
+   "connections": [
+    {
+     "slot": "hardware-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "hardware-observe",
+   "plug": "hardware-observe",
+   "snap": "hwctl"
+  },
+  {
+   "apps": [
+    "hwctl-daemon"
+   ],
+   "connections": [
+    {
+     "slot": "kernel-module-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "kernel-module-observe",
+   "plug": "kernel-module-observe",
+   "snap": "hwctl"
+  },
+  {
+   "apps": [
+    "hwctl-daemon"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "hwctl"
+  },
+  {
+   "apps": [
+    "hwctl-daemon"
+   ],
+   "connections": [
+    {
+     "slot": "network-bind",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network-bind",
+   "plug": "network-bind",
+   "snap": "hwctl"
+  },
+  {
+   "apps": [
+    "hwctl-daemon"
+   ],
+   "interface": "network-setup-observe",
+   "plug": "network-setup-observe",
+   "snap": "hwctl"
+  },
+  {
+   "apps": [
+    "hwctl-daemon"
+   ],
+   "connections": [
+    {
+     "slot": "system-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "system-observe",
+   "plug": "system-observe",
+   "snap": "hwctl"
+  },
+  {
+   "apps": [
+    "component-monitor"
+   ],
+   "attrs": {
+    "content": "kernel-gpu-2404",
+    "target": "$SNAP/kernel-gpu-2404"
+   },
+   "interface": "content",
+   "plug": "kernel-gpu-2404",
+   "snap": "mesa-2404"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "audio-playback",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "audio-playback",
+   "plug": "audio-playback",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "interface": "avahi-observe",
+   "plug": "avahi-observe",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "allow-sandbox": true
+   },
+   "connections": [
+    {
+     "slot": "browser-support",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "browser-support",
+   "plug": "browser-sandbox",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "camera",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "camera",
+   "plug": "camera",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "content": "chromium-ffmpeg-git-2026-10-02",
+    "default-provider": "chromium-ffmpeg",
+    "target": "$SNAP"
+   },
+   "connections": [
+    {
+     "slot": "chromium-ffmpeg-git-2026-10-02",
+     "snap": "chromium-ffmpeg"
+    }
+   ],
+   "interface": "content",
+   "plug": "chromium-ffmpeg-git-2026-10-02",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "interface": "cups-control",
+   "plug": "cups-control",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "home",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "home",
+   "plug": "home",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "interface": "mount-observe",
+   "plug": "mount-observe",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "interface": "network-control",
+   "plug": "network-control",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "interface": "network-manager",
+   "plug": "network-manager",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "interface": "password-manager-service",
+   "plug": "password-manager-service",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "interface": "process-control",
+   "plug": "process-control",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "pulseaudio",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "pulseaudio",
+   "plug": "pulseaudio",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "removable-media",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "removable-media",
+   "plug": "removable-media",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "screen-inhibit-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "screen-inhibit-control",
+   "plug": "screen-inhibit-control",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "u2f-devices",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "u2f-devices",
+   "plug": "u2f-devices",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "unity7",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "unity7",
+   "plug": "unity7",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "upower-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "upower-observe",
+   "plug": "upower-observe",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "browser-support",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "browser-support",
+   "plug": "browser-support",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "home",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "home",
+   "plug": "home",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "interface": "network-observe",
+   "plug": "network-observe",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "interface": "password-manager-service",
+   "plug": "password-manager-service",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "unity7",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "unity7",
+   "plug": "unity7",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "postman"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "postman"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "scripted"
+   ],
+   "connections": [
+    {
+     "slot": "audio-playback",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "audio-playback",
+   "plug": "audio-playback",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "scripted"
+   ],
+   "interface": "audio-record",
+   "plug": "audio-record",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "scripted"
+   ],
+   "interface": "camera",
+   "plug": "camera",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "daemon",
+    "logging-level",
+    "scripted",
+    "echo"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "daemon",
+    "logging-level",
+    "scripted",
+    "echo"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "scripted"
+   ],
+   "connections": [
+    {
+     "slot": "home",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "home",
+   "plug": "home",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "logging-level",
+    "scripted",
+    "echo",
+    "daemon"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "scripted"
+   ],
+   "attrs": {
+    "handler-service": "daemon"
+   },
+   "connections": [
+    {
+     "slot": "snap-interfaces-requests-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "snap-interfaces-requests-control",
+   "plug": "snap-interfaces-requests-control",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "echo",
+    "daemon",
+    "logging-level",
+    "scripted"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "prompting-client"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "home",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "home",
+   "plug": "home",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "network-bind",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network-bind",
+   "plug": "network-bind",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "interface": "network-control",
+   "plug": "network-control",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "interface": "network-manager",
+   "plug": "network-manager",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "network-status",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network-status",
+   "plug": "network-status",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "interface": "raw-usb",
+   "plug": "raw-usb",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "interface": "removable-media",
+   "plug": "removable-media",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "unity7",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "unity7",
+   "plug": "unity7",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "qbittorrent"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "qbittorrent-arnatious"
+  },
+  {
+   "apps": [
+    "show-updates",
+    "packagekit-session-installer",
+    "snap-store"
+   ],
+   "connections": [
+    {
+     "slot": "appstream-metadata",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "appstream-metadata",
+   "plug": "appstream-metadata",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-launch",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-launch",
+   "plug": "desktop-launch",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "packagekit-session-installer",
+    "snap-store",
+    "show-updates"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "packagekit-session-installer",
+    "snap-store",
+    "show-updates"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "packagekit-session-installer",
+    "snap-store",
+    "show-updates"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "show-updates",
+    "packagekit-session-installer",
+    "snap-store"
+   ],
+   "connections": [
+    {
+     "slot": "packagekit-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "packagekit-control",
+   "plug": "packagekit-control",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "connections": [
+    {
+     "slot": "snapd-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "snapd-control",
+   "plug": "snapd-control",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "show-updates",
+    "packagekit-session-installer",
+    "snap-store"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "connections": [
+    {
+     "slot": "ubuntu-drivers-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "ubuntu-drivers-observe",
+   "plug": "ubuntu-drivers-observe",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "packagekit-session-installer",
+    "snap-store",
+    "show-updates"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "snap-store"
+  },
+  {
+   "interface": "cuda-driver-libs",
+   "plug": "cuda-driver-libs",
+   "snap": "snapd"
+  },
+  {
+   "interface": "egl-driver-libs",
+   "plug": "egl-driver-libs",
+   "snap": "snapd"
+  },
+  {
+   "interface": "gbm-driver-libs",
+   "plug": "gbm-driver-libs",
+   "snap": "snapd"
+  },
+  {
+   "interface": "nvidia-video-driver-libs",
+   "plug": "nvidia-video-driver-libs",
+   "snap": "snapd"
+  },
+  {
+   "interface": "opengl-driver-libs",
+   "plug": "opengl-driver-libs",
+   "snap": "snapd"
+  },
+  {
+   "interface": "opengles-driver-libs",
+   "plug": "opengles-driver-libs",
+   "snap": "snapd"
+  },
+  {
+   "interface": "vulkan-driver-libs",
+   "plug": "vulkan-driver-libs",
+   "snap": "snapd"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-launch",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-launch",
+   "plug": "desktop-launch",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-platform"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "gsettings",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "gsettings",
+   "plug": "gsettings",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "login-session-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "login-session-observe",
+   "plug": "login-session-observe",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "read": [
+     "/snap"
+    ]
+   },
+   "connections": [
+    {
+     "slot": "system-files",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "system-files",
+   "plug": "snap",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "snap-refresh-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "snap-refresh-observe",
+   "plug": "snap-refresh-observe",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "snap-themes-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "snap-themes-control",
+   "plug": "snap-themes-control",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "unity7",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "unity7",
+   "plug": "unity7",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "interface": "alsa",
+   "plug": "alsa",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "audio-playback",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "audio-playback",
+   "plug": "audio-playback",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "audio-record",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "audio-record",
+   "plug": "audio-record",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "interface": "avahi-control",
+   "plug": "avahi-control",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "avahi-observe",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "avahi-observe",
+   "plug": "avahi-observe",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "camera",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "camera",
+   "plug": "camera",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "mount-host-font-cache": false
+   },
+   "connections": [
+    {
+     "slot": "desktop",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop",
+   "plug": "desktop",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "desktop-legacy",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "plug": "desktop-legacy",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "read": [
+     "$HOME/.config/aacs"
+    ]
+   },
+   "connections": [
+    {
+     "slot": "personal-files",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "personal-files",
+   "plug": "dot-config-aacs",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "dvb",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "dvb",
+   "plug": "dvb",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "content": "gtk-2-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-2-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-2-themes",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "interface": "hardware-observe",
+   "plug": "hardware-observe",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "home",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "home",
+   "plug": "home",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/icons"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "interface": "jack1",
+   "plug": "jack1",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "content": "kf6-core24-all",
+    "default-provider": "kf6-core24",
+    "target": "$SNAP/kf6"
+   },
+   "connections": [
+    {
+     "slot": "kf6-core24-slot",
+     "snap": "kf6-core24"
+    }
+   ],
+   "interface": "content",
+   "plug": "kf6-core24",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "media-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "media-control",
+   "plug": "media-control",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "interface": "mount-observe",
+   "plug": "mount-observe",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "network",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network",
+   "plug": "network",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "network-bind",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "network-bind",
+   "plug": "network-bind",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "opengl",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "opengl",
+   "plug": "opengl",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "optical-drive",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "optical-drive",
+   "plug": "optical-drive",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "removable-media",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "removable-media",
+   "plug": "removable-media",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "screen-inhibit-control",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "screen-inhibit-control",
+   "plug": "screen-inhibit-control",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "attrs": {
+    "content": "sound-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/data-dir/sounds"
+   },
+   "connections": [
+    {
+     "slot": "sound-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "sound-themes",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "interface": "udisks2",
+   "plug": "udisks2",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "unity7",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "unity7",
+   "plug": "unity7",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "wayland",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "wayland",
+   "plug": "wayland",
+   "snap": "vlc"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "connections": [
+    {
+     "slot": "x11",
+     "snap": "snapd"
+    }
+   ],
+   "interface": "x11",
+   "plug": "x11",
+   "snap": "vlc"
+  }
+ ],
+ "slots": [
+  {
+   "apps": [
+    "brave"
+   ],
+   "attrs": {
+    "name": "brave"
+   },
+   "interface": "mpris",
+   "slot": "mpris",
+   "snap": "brave"
+  },
+  {
+   "attrs": {
+    "content": "chromium-ffmpeg-127365",
+    "source": {
+     "read": [
+      "$SNAP/chromium-ffmpeg-127365/chromium-ffmpeg"
+     ]
+    }
+   },
+   "interface": "content",
+   "slot": "chromium-ffmpeg-127365",
+   "snap": "chromium-ffmpeg"
+  },
+  {
+   "attrs": {
+    "content": "chromium-ffmpeg-git-2026-02-09",
+    "source": {
+     "read": [
+      "$SNAP/chromium-ffmpeg-git-2026-02-09/chromium-ffmpeg"
+     ]
+    }
+   },
+   "interface": "content",
+   "slot": "chromium-ffmpeg-git-2026-02-09",
+   "snap": "chromium-ffmpeg"
+  },
+  {
+   "attrs": {
+    "content": "chromium-ffmpeg-git-2026-03-16",
+    "source": {
+     "read": [
+      "$SNAP/chromium-ffmpeg-git-2026-03-16/chromium-ffmpeg"
+     ]
+    }
+   },
+   "interface": "content",
+   "slot": "chromium-ffmpeg-git-2026-03-16",
+   "snap": "chromium-ffmpeg"
+  },
+  {
+   "attrs": {
+    "content": "chromium-ffmpeg-git-2026-05-18",
+    "source": {
+     "read": [
+      "$SNAP/chromium-ffmpeg-git-2026-05-18/chromium-ffmpeg"
+     ]
+    }
+   },
+   "interface": "content",
+   "slot": "chromium-ffmpeg-git-2026-05-18",
+   "snap": "chromium-ffmpeg"
+  },
+  {
+   "attrs": {
+    "content": "chromium-ffmpeg-git-2026-08-25",
+    "source": {
+     "read": [
+      "$SNAP/chromium-ffmpeg-git-2026-08-25/chromium-ffmpeg"
+     ]
+    }
+   },
+   "interface": "content",
+   "slot": "chromium-ffmpeg-git-2026-08-25",
+   "snap": "chromium-ffmpeg"
+  },
+  {
+   "attrs": {
+    "content": "chromium-ffmpeg-git-2026-10-02",
+    "source": {
+     "read": [
+      "$SNAP/chromium-ffmpeg-git-2026-10-02/chromium-ffmpeg"
+     ]
+    }
+   },
+   "connections": [
+    {
+     "plug": "chromium-ffmpeg-git-2026-10-02",
+     "snap": "opera"
+    }
+   ],
+   "interface": "content",
+   "slot": "chromium-ffmpeg-git-2026-10-02",
+   "snap": "chromium-ffmpeg"
+  },
+  {
+   "apps": [
+    "cupsctl",
+    "cups-browsed",
+    "cupsd",
+    "cupsdisable",
+    "cupstestppd",
+    "lpr",
+    "lpinfo",
+    "gs",
+    "lpoptions",
+    "accept",
+    "cupsaccept",
+    "lpstat",
+    "cancel",
+    "cupsenable",
+    "lpq",
+    "ipptool",
+    "lprm",
+    "lpadmin",
+    "ippeveprinter",
+    "ippfind",
+    "lpc",
+    "cupsfilter",
+    "lp",
+    "reject",
+    "cupsreject",
+    "driverless"
+   ],
+   "attrs": {
+    "cups-socket-directory": "$SNAP_COMMON/run"
+   },
+   "interface": "cups",
+   "slot": "cups",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "cupsd",
+    "cupstestppd",
+    "lpadmin",
+    "cancel",
+    "lpq",
+    "driverless",
+    "lpr",
+    "lprm",
+    "cupsctl",
+    "lpinfo",
+    "lpoptions",
+    "ippfind",
+    "cupsenable",
+    "gs",
+    "cupsdisable",
+    "accept",
+    "cupsaccept",
+    "lpstat",
+    "cupsfilter",
+    "lpc",
+    "reject",
+    "ipptool",
+    "lp",
+    "ippeveprinter",
+    "cupsreject",
+    "cups-browsed"
+   ],
+   "interface": "cups-control",
+   "slot": "cups-control",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "cupsreject",
+    "ipptool",
+    "lprm",
+    "gs",
+    "cupsdisable",
+    "lpstat",
+    "cupstestppd",
+    "lpadmin",
+    "lp",
+    "reject",
+    "cupsenable",
+    "ippfind",
+    "lpq",
+    "driverless",
+    "lpc",
+    "cupsd",
+    "lpoptions",
+    "accept",
+    "cupsaccept",
+    "cupsfilter",
+    "lpr",
+    "cupsctl",
+    "cups-browsed",
+    "lpinfo",
+    "cancel",
+    "ippeveprinter"
+   ],
+   "attrs": {
+    "content": "foo",
+    "read": [
+     "$SNAP/meta/snap.yaml"
+    ]
+   },
+   "interface": "content",
+   "slot": "install-cups-runtime-dependency",
+   "snap": "cups"
+  },
+  {
+   "apps": [
+    "firmware-updater-app"
+   ],
+   "attrs": {
+    "bus": "session",
+    "name": "com.canonical.firmware_updater"
+   },
+   "interface": "dbus",
+   "slot": "dbus-slot",
+   "snap": "firmware-updater"
+  },
+  {
+   "attrs": {
+    "content": "gnome-42-2204",
+    "read": [
+     "/"
+    ]
+   },
+   "connections": [
+    {
+     "plug": "gnome-42-2204",
+     "snap": "brave"
+    }
+   ],
+   "interface": "content",
+   "slot": "gnome-42-2204",
+   "snap": "gnome-42-2204"
+  },
+  {
+   "attrs": {
+    "content": "gnome-46-2404",
+    "read": [
+     "/"
+    ]
+   },
+   "connections": [
+    {
+     "plug": "gnome-46-2404",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "gnome-46-2404",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "gnome-46-2404",
+     "snap": "opera"
+    },
+    {
+     "plug": "gnome-46-2404",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "gnome-46-2404",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "gnome-46-2404",
+     "snap": "snapd-desktop-integration"
+    }
+   ],
+   "interface": "content",
+   "slot": "gnome-46-2404",
+   "snap": "gnome-46-2404"
+  },
+  {
+   "attrs": {
+    "content": "gtk-2-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/gtk2/Adwaita",
+      "$SNAP/share/gtk2/Adwaita-dark",
+      "$SNAP/share/gtk2/HighContrast",
+      "$SNAP/share/gtk2/Ambiance",
+      "$SNAP/share/gtk2/Radiance",
+      "$SNAP/share/gtk2/Arc",
+      "$SNAP/share/gtk2/Arc-Dark",
+      "$SNAP/share/gtk2/Arc-Darker",
+      "$SNAP/share/gtk2/Breeze",
+      "$SNAP/share/gtk2/Breeze-Dark",
+      "$SNAP/share/gtk2/Yaru",
+      "$SNAP/share/gtk2/Yaru-bark",
+      "$SNAP/share/gtk2/Yaru-blue",
+      "$SNAP/share/gtk2/Yaru-magenta",
+      "$SNAP/share/gtk2/Yaru-olive",
+      "$SNAP/share/gtk2/Yaru-prussiangreen",
+      "$SNAP/share/gtk2/Yaru-purple",
+      "$SNAP/share/gtk2/Yaru-red",
+      "$SNAP/share/gtk2/Yaru-sage",
+      "$SNAP/share/gtk2/Yaru-viridian",
+      "$SNAP/share/gtk2/Yaru-dark",
+      "$SNAP/share/gtk2/Yaru-bark-dark",
+      "$SNAP/share/gtk2/Yaru-blue-dark",
+      "$SNAP/share/gtk2/Yaru-magenta-dark",
+      "$SNAP/share/gtk2/Yaru-olive-dark",
+      "$SNAP/share/gtk2/Yaru-prussiangreen-dark",
+      "$SNAP/share/gtk2/Yaru-purple-dark",
+      "$SNAP/share/gtk2/Yaru-red-dark",
+      "$SNAP/share/gtk2/Yaru-sage-dark",
+      "$SNAP/share/gtk2/Yaru-viridian-dark",
+      "$SNAP/share/gtk2/elementary",
+      "$SNAP/share/gtk2/Ambiant-MATE",
+      "$SNAP/share/gtk2/Ambiant-MATE-Dark",
+      "$SNAP/share/gtk2/Radiant-MATE",
+      "$SNAP/share/gtk2/Yaru-MATE-light",
+      "$SNAP/share/gtk2/Yaru-MATE-dark",
+      "$SNAP/share/gtk2/Yaru-mate",
+      "$SNAP/share/gtk2/Yaru-mate-dark",
+      "$SNAP/share/gtk2/Matcha-aliz",
+      "$SNAP/share/gtk2/Matcha-azul",
+      "$SNAP/share/gtk2/Matcha-dark-aliz",
+      "$SNAP/share/gtk2/Matcha-dark-azul",
+      "$SNAP/share/gtk2/Matcha-dark-sea",
+      "$SNAP/share/gtk2/Matcha-sea",
+      "$SNAP/share/gtk2/Greybird",
+      "$SNAP/share/gtk2/Greybird-dark",
+      "$SNAP/share/gtk2/Materia-compact",
+      "$SNAP/share/gtk2/Materia-dark-compact"
+     ]
+    }
+   },
+   "connections": [
+    {
+     "plug": "gtk-2-themes",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "content",
+   "slot": "gtk-2-themes",
+   "snap": "gtk-common-themes"
+  },
+  {
+   "attrs": {
+    "content": "gtk-3-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/themes/Adwaita",
+      "$SNAP/share/themes/Adwaita-dark",
+      "$SNAP/share/themes/HighContrast",
+      "$SNAP/share/themes/Ambiance",
+      "$SNAP/share/themes/Radiance",
+      "$SNAP/share/themes/Arc",
+      "$SNAP/share/themes/Arc-Dark",
+      "$SNAP/share/themes/Arc-Darker",
+      "$SNAP/share/themes/Breeze",
+      "$SNAP/share/themes/Breeze-Dark",
+      "$SNAP/share/themes/Yaru-light",
+      "$SNAP/share/themes/Yaru",
+      "$SNAP/share/themes/Yaru-bark",
+      "$SNAP/share/themes/Yaru-blue",
+      "$SNAP/share/themes/Yaru-magenta",
+      "$SNAP/share/themes/Yaru-olive",
+      "$SNAP/share/themes/Yaru-prussiangreen",
+      "$SNAP/share/themes/Yaru-purple",
+      "$SNAP/share/themes/Yaru-red",
+      "$SNAP/share/themes/Yaru-sage",
+      "$SNAP/share/themes/Yaru-viridian",
+      "$SNAP/share/themes/Yaru-dark",
+      "$SNAP/share/themes/Yaru-bark-dark",
+      "$SNAP/share/themes/Yaru-blue-dark",
+      "$SNAP/share/themes/Yaru-magenta-dark",
+      "$SNAP/share/themes/Yaru-olive-dark",
+      "$SNAP/share/themes/Yaru-prussiangreen-dark",
+      "$SNAP/share/themes/Yaru-purple-dark",
+      "$SNAP/share/themes/Yaru-red-dark",
+      "$SNAP/share/themes/Yaru-sage-dark",
+      "$SNAP/share/themes/Yaru-viridian-dark",
+      "$SNAP/share/themes/elementary",
+      "$SNAP/share/themes/Ambiant-MATE",
+      "$SNAP/share/themes/Ambiant-MATE-Dark",
+      "$SNAP/share/themes/Radiant-MATE",
+      "$SNAP/share/themes/Yaru-MATE-light",
+      "$SNAP/share/themes/Yaru-MATE-dark",
+      "$SNAP/share/themes/Yaru-mate",
+      "$SNAP/share/themes/Yaru-mate-dark",
+      "$SNAP/share/themes/Matcha-aliz",
+      "$SNAP/share/themes/Matcha-azul",
+      "$SNAP/share/themes/Matcha-dark-aliz",
+      "$SNAP/share/themes/Matcha-dark-azul",
+      "$SNAP/share/themes/Matcha-dark-sea",
+      "$SNAP/share/themes/Matcha-sea",
+      "$SNAP/share/themes/Greybird",
+      "$SNAP/share/themes/Greybird-dark",
+      "$SNAP/share/themes/Materia",
+      "$SNAP/share/themes/Materia-compact",
+      "$SNAP/share/themes/Materia-dark",
+      "$SNAP/share/themes/Materia-dark-compact",
+      "$SNAP/share/themes/Materia-light",
+      "$SNAP/share/themes/Materia-light-compact"
+     ]
+    }
+   },
+   "connections": [
+    {
+     "plug": "gtk-3-themes",
+     "snap": "brave"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "opera"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "content",
+   "slot": "gtk-3-themes",
+   "snap": "gtk-common-themes"
+  },
+  {
+   "attrs": {
+    "content": "icon-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/icons/default",
+      "$SNAP/share/icons/Adwaita",
+      "$SNAP/share/icons/hicolor",
+      "$SNAP/share/icons/HighContrast",
+      "$SNAP/share/icons/Humanity",
+      "$SNAP/share/icons/Humanity-Dark",
+      "$SNAP/share/icons/ubuntu-mono-dark",
+      "$SNAP/share/icons/ubuntu-mono-light",
+      "$SNAP/share/icons/DMZ-Black",
+      "$SNAP/share/icons/DMZ-White",
+      "$SNAP/share/icons/Yaru",
+      "$SNAP/share/icons/Yaru-bark",
+      "$SNAP/share/icons/Yaru-blue",
+      "$SNAP/share/icons/Yaru-magenta",
+      "$SNAP/share/icons/Yaru-olive",
+      "$SNAP/share/icons/Yaru-prussiangreen",
+      "$SNAP/share/icons/Yaru-purple",
+      "$SNAP/share/icons/Yaru-red",
+      "$SNAP/share/icons/Yaru-sage",
+      "$SNAP/share/icons/Yaru-viridian",
+      "$SNAP/share/icons/Yaru-dark",
+      "$SNAP/share/icons/Yaru-bark-dark",
+      "$SNAP/share/icons/Yaru-blue-dark",
+      "$SNAP/share/icons/Yaru-magenta-dark",
+      "$SNAP/share/icons/Yaru-olive-dark",
+      "$SNAP/share/icons/Yaru-prussiangreen-dark",
+      "$SNAP/share/icons/Yaru-purple-dark",
+      "$SNAP/share/icons/Yaru-red-dark",
+      "$SNAP/share/icons/Yaru-sage-dark",
+      "$SNAP/share/icons/Yaru-viridian-dark",
+      "$SNAP/share/icons/elementary",
+      "$SNAP/share/icons/Ambiant-MATE",
+      "$SNAP/share/icons/Radiant-MATE",
+      "$SNAP/share/icons/Yaru-MATE-light",
+      "$SNAP/share/icons/Yaru-MATE-dark",
+      "$SNAP/share/icons/Yaru-mate",
+      "$SNAP/share/icons/Yaru-mate-dark",
+      "$SNAP/share/icons/Papirus-Adapta-Maia",
+      "$SNAP/share/icons/Papirus-Adapta-Nokto-Maia",
+      "$SNAP/share/icons/Papirus-Dark-Maia",
+      "$SNAP/share/icons/Papirus-Light-Maia",
+      "$SNAP/share/icons/Papirus-Maia",
+      "$SNAP/share/icons/breeze_cursors",
+      "$SNAP/share/icons/Breeze_Snow",
+      "$SNAP/share/icons/elementary-xfce",
+      "$SNAP/share/icons/elementary-xfce-dark",
+      "$SNAP/share/icons/elementary-xfce-darker",
+      "$SNAP/share/icons/elementary-xfce-darkest",
+      "$SNAP/share/icons/handhelds",
+      "$SNAP/share/icons/redglass",
+      "$SNAP/share/icons/whiteglass"
+     ]
+    }
+   },
+   "connections": [
+    {
+     "plug": "icon-themes",
+     "snap": "brave"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "opera"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "content",
+   "slot": "icon-themes",
+   "snap": "gtk-common-themes"
+  },
+  {
+   "attrs": {
+    "content": "sound-themes",
+    "source": {
+     "read": [
+      "$SNAP/share/sounds/Yaru",
+      "$SNAP/share/sounds/freedesktop"
+     ]
+    }
+   },
+   "connections": [
+    {
+     "plug": "sound-themes",
+     "snap": "brave"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "opera"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "sound-themes",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "content",
+   "slot": "sound-themes",
+   "snap": "gtk-common-themes"
+  },
+  {
+   "attrs": {
+    "content": "kf6-core24",
+    "read": [
+     "."
+    ]
+   },
+   "interface": "content",
+   "slot": "kf6-core24",
+   "snap": "kf6-core24"
+  },
+  {
+   "attrs": {
+    "content": "kf6-core24-all",
+    "read": [
+     "."
+    ]
+   },
+   "connections": [
+    {
+     "plug": "kf6-core24",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "content",
+   "slot": "kf6-core24-slot",
+   "snap": "kf6-core24"
+  },
+  {
+   "apps": [
+    "component-monitor"
+   ],
+   "attrs": {
+    "content": "gpu-2404",
+    "read": [
+     "$SNAP",
+     "$SNAP_DATA/kernel-gpu-2404"
+    ]
+   },
+   "connections": [
+    {
+     "plug": "gpu-2404",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "opera"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "content",
+   "slot": "gpu-2404",
+   "snap": "mesa-2404"
+  },
+  {
+   "apps": [
+    "opera"
+   ],
+   "attrs": {
+    "bus": "session",
+    "name": "com.opera.opera"
+   },
+   "interface": "dbus",
+   "slot": "dbus-daemon",
+   "snap": "opera"
+  },
+  {
+   "apps": [
+    "snap-store",
+    "show-updates",
+    "packagekit-session-installer"
+   ],
+   "attrs": {
+    "bus": "session",
+    "name": "io.snapcraft.Store"
+   },
+   "interface": "dbus",
+   "slot": "dbus-name",
+   "snap": "snap-store"
+  },
+  {
+   "apps": [
+    "packagekit-session-installer"
+   ],
+   "attrs": {
+    "bus": "session",
+    "name": "org.freedesktop.PackageKit"
+   },
+   "interface": "dbus",
+   "slot": "packagekit-session",
+   "snap": "snap-store"
+  },
+  {
+   "interface": "accel",
+   "slot": "accel",
+   "snap": "snapd"
+  },
+  {
+   "interface": "account-control",
+   "slot": "account-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "accounts-service",
+   "slot": "accounts-service",
+   "snap": "snapd"
+  },
+  {
+   "interface": "acrn-support",
+   "slot": "acrn-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "adb-support",
+   "slot": "adb-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "allegro-vcu",
+   "slot": "allegro-vcu",
+   "snap": "snapd"
+  },
+  {
+   "interface": "alsa",
+   "slot": "alsa",
+   "snap": "snapd"
+  },
+  {
+   "interface": "apparmor-observe",
+   "slot": "apparmor-observe",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "appstream-metadata",
+     "snap": "snap-store"
+    }
+   ],
+   "interface": "appstream-metadata",
+   "slot": "appstream-metadata",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "audio-playback",
+     "snap": "brave"
+    },
+    {
+     "plug": "audio-playback",
+     "snap": "opera"
+    },
+    {
+     "plug": "audio-playback",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "audio-playback",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "audio-playback",
+   "slot": "audio-playback",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "audio-record",
+     "snap": "brave"
+    },
+    {
+     "plug": "audio-record",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "audio-record",
+   "slot": "audio-record",
+   "snap": "snapd"
+  },
+  {
+   "interface": "auditd-support",
+   "slot": "auditd-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "autopilot-introspection",
+   "slot": "autopilot-introspection",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "avahi-control",
+     "snap": "cups"
+    }
+   ],
+   "interface": "avahi-control",
+   "slot": "avahi-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "avahi-observe",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "avahi-observe",
+   "slot": "avahi-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "block-devices",
+   "slot": "block-devices",
+   "snap": "snapd"
+  },
+  {
+   "interface": "bluetooth-control",
+   "slot": "bluetooth-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "bluez",
+     "snap": "brave"
+    }
+   ],
+   "interface": "bluez",
+   "slot": "bluez",
+   "snap": "snapd"
+  },
+  {
+   "interface": "broadcom-asic-control",
+   "slot": "broadcom-asic-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "browser-sandbox",
+     "snap": "brave"
+    },
+    {
+     "plug": "browser-sandbox",
+     "snap": "opera"
+    },
+    {
+     "plug": "browser-support",
+     "snap": "postman"
+    }
+   ],
+   "interface": "browser-support",
+   "slot": "browser-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "calendar-service",
+   "slot": "calendar-service",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "camera",
+     "snap": "brave"
+    },
+    {
+     "plug": "camera",
+     "snap": "opera"
+    },
+    {
+     "plug": "camera",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "camera",
+   "slot": "camera",
+   "snap": "snapd"
+  },
+  {
+   "interface": "can-bus",
+   "slot": "can-bus",
+   "snap": "snapd"
+  },
+  {
+   "interface": "checkbox-support",
+   "slot": "checkbox-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "cifs-mount",
+   "slot": "cifs-mount",
+   "snap": "snapd"
+  },
+  {
+   "interface": "classic-support",
+   "slot": "classic-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "confdb",
+   "slot": "confdb",
+   "snap": "snapd"
+  },
+  {
+   "interface": "contacts-service",
+   "slot": "contacts-service",
+   "snap": "snapd"
+  },
+  {
+   "interface": "core-support",
+   "slot": "core-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "cpu-control",
+   "slot": "cpu-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "cups-control",
+     "snap": "brave"
+    },
+    {
+     "plug": "cups-host",
+     "snap": "cups"
+    }
+   ],
+   "interface": "cups-control",
+   "slot": "cups-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "daemon-notify",
+   "slot": "daemon-notify",
+   "snap": "snapd"
+  },
+  {
+   "interface": "dcdbas-control",
+   "slot": "dcdbas-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "desktop",
+     "snap": "brave"
+    },
+    {
+     "plug": "desktop",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "desktop",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "desktop",
+     "snap": "opera"
+    },
+    {
+     "plug": "desktop",
+     "snap": "postman"
+    },
+    {
+     "plug": "desktop",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "desktop",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "desktop",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "desktop",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "desktop",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "desktop",
+   "slot": "desktop",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "desktop-launch",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "desktop-launch",
+     "snap": "snapd-desktop-integration"
+    }
+   ],
+   "interface": "desktop-launch",
+   "slot": "desktop-launch",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "desktop-legacy",
+     "snap": "brave"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "opera"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "postman"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "desktop-legacy",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "desktop-legacy",
+   "slot": "desktop-legacy",
+   "snap": "snapd"
+  },
+  {
+   "interface": "device-buttons",
+   "slot": "device-buttons",
+   "snap": "snapd"
+  },
+  {
+   "interface": "devlxd",
+   "slot": "devlxd",
+   "snap": "snapd"
+  },
+  {
+   "interface": "display-control",
+   "slot": "display-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "dm-crypt",
+   "slot": "dm-crypt",
+   "snap": "snapd"
+  },
+  {
+   "interface": "dm-multipath",
+   "slot": "dm-multipath",
+   "snap": "snapd"
+  },
+  {
+   "interface": "docker",
+   "slot": "docker",
+   "snap": "snapd"
+  },
+  {
+   "interface": "docker-support",
+   "slot": "docker-support",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "dvb",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "dvb",
+   "slot": "dvb",
+   "snap": "snapd"
+  },
+  {
+   "interface": "firewall-control",
+   "slot": "firewall-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "firmware-updater-support",
+     "snap": "firmware-updater"
+    }
+   ],
+   "interface": "firmware-updater-support",
+   "slot": "firmware-updater-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "fpga",
+   "slot": "fpga",
+   "snap": "snapd"
+  },
+  {
+   "interface": "framebuffer",
+   "slot": "framebuffer",
+   "snap": "snapd"
+  },
+  {
+   "interface": "fuse-support",
+   "slot": "fuse-support",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "fwupd",
+     "snap": "firmware-updater"
+    }
+   ],
+   "interface": "fwupd",
+   "slot": "fwupd",
+   "snap": "snapd"
+  },
+  {
+   "interface": "gconf",
+   "slot": "gconf",
+   "snap": "snapd"
+  },
+  {
+   "interface": "gpg-keys",
+   "slot": "gpg-keys",
+   "snap": "snapd"
+  },
+  {
+   "interface": "gpg-public-keys",
+   "slot": "gpg-public-keys",
+   "snap": "snapd"
+  },
+  {
+   "interface": "gpio-control",
+   "slot": "gpio-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "gpio-memory-control",
+   "slot": "gpio-memory-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "greengrass-support",
+   "slot": "greengrass-support",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "gsettings",
+     "snap": "brave"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "opera"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "postman"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "gsettings",
+     "snap": "snapd-desktop-integration"
+    }
+   ],
+   "interface": "gsettings",
+   "slot": "gsettings",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "hardware-observe",
+     "snap": "brave"
+    },
+    {
+     "plug": "hardware-observe",
+     "snap": "hwctl"
+    }
+   ],
+   "interface": "hardware-observe",
+   "slot": "hardware-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "hardware-random-control",
+   "slot": "hardware-random-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "hardware-random-observe",
+   "slot": "hardware-random-observe",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "home",
+     "snap": "brave"
+    },
+    {
+     "plug": "home",
+     "snap": "cups"
+    },
+    {
+     "plug": "home",
+     "snap": "opera"
+    },
+    {
+     "plug": "home",
+     "snap": "postman"
+    },
+    {
+     "plug": "home",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "home",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "home",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "home",
+   "slot": "home",
+   "snap": "snapd"
+  },
+  {
+   "interface": "hostname-control",
+   "slot": "hostname-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "hugepages-control",
+   "slot": "hugepages-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "intel-mei",
+   "slot": "intel-mei",
+   "snap": "snapd"
+  },
+  {
+   "interface": "intel-qat",
+   "slot": "intel-qat",
+   "snap": "snapd"
+  },
+  {
+   "interface": "io-ports-control",
+   "slot": "io-ports-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ion-memory-control",
+   "slot": "ion-memory-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "iscsi-initiator",
+   "slot": "iscsi-initiator",
+   "snap": "snapd"
+  },
+  {
+   "interface": "jack1",
+   "slot": "jack1",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "joystick",
+     "snap": "brave"
+    }
+   ],
+   "interface": "joystick",
+   "slot": "joystick",
+   "snap": "snapd"
+  },
+  {
+   "interface": "juju-client-observe",
+   "slot": "juju-client-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kerberos-tickets",
+   "slot": "kerberos-tickets",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kernel-crypto-api",
+   "slot": "kernel-crypto-api",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kernel-firmware-control",
+   "slot": "kernel-firmware-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kernel-module-control",
+   "slot": "kernel-module-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kernel-module-load",
+   "slot": "kernel-module-load",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "kernel-module-observe",
+     "snap": "hwctl"
+    }
+   ],
+   "interface": "kernel-module-observe",
+   "slot": "kernel-module-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kernel-sched-ext-control",
+   "slot": "kernel-sched-ext-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kubernetes-support",
+   "slot": "kubernetes-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "kvm",
+   "slot": "kvm",
+   "snap": "snapd"
+  },
+  {
+   "interface": "libvirt",
+   "slot": "libvirt",
+   "snap": "snapd"
+  },
+  {
+   "interface": "locale-control",
+   "slot": "locale-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "log-observe",
+   "slot": "log-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "login-session-control",
+   "slot": "login-session-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "login-session-observe",
+     "snap": "snapd-desktop-integration"
+    }
+   ],
+   "interface": "login-session-observe",
+   "slot": "login-session-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "lxd-support",
+   "slot": "lxd-support",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "media-control",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "media-control",
+   "slot": "media-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "mediatek-accel",
+   "slot": "mediatek-accel",
+   "snap": "snapd"
+  },
+  {
+   "interface": "microceph-support",
+   "slot": "microceph-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "microstack-support",
+   "slot": "microstack-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "modem-manager",
+   "slot": "modem-manager",
+   "snap": "snapd"
+  },
+  {
+   "interface": "mount-control",
+   "slot": "mount-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "mount-observe",
+   "slot": "mount-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "multipass-support",
+   "slot": "multipass-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "netlink-audit",
+   "slot": "netlink-audit",
+   "snap": "snapd"
+  },
+  {
+   "interface": "netlink-connector",
+   "slot": "netlink-connector",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "network",
+     "snap": "brave"
+    },
+    {
+     "plug": "network",
+     "snap": "cups"
+    },
+    {
+     "plug": "network",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "network",
+     "snap": "hwctl"
+    },
+    {
+     "plug": "network",
+     "snap": "opera"
+    },
+    {
+     "plug": "network",
+     "snap": "postman"
+    },
+    {
+     "plug": "network",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "network",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "network",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "network",
+   "slot": "network",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "network-bind",
+     "snap": "brave"
+    },
+    {
+     "plug": "network-bind",
+     "snap": "cups"
+    },
+    {
+     "plug": "network-bind",
+     "snap": "hwctl"
+    },
+    {
+     "plug": "network-bind",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "network-bind",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "network-bind",
+   "slot": "network-bind",
+   "snap": "snapd"
+  },
+  {
+   "interface": "network-control",
+   "slot": "network-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "network-manager",
+   "slot": "network-manager",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "network-manager-observe",
+     "snap": "cups"
+    }
+   ],
+   "interface": "network-manager-observe",
+   "slot": "network-manager-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "network-observe",
+   "slot": "network-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "network-setup-control",
+   "slot": "network-setup-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "network-setup-observe",
+   "slot": "network-setup-observe",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "network-status",
+     "snap": "qbittorrent-arnatious"
+    }
+   ],
+   "interface": "network-status",
+   "slot": "network-status",
+   "snap": "snapd"
+  },
+  {
+   "interface": "nfs-mount",
+   "slot": "nfs-mount",
+   "snap": "snapd"
+  },
+  {
+   "interface": "nomad-support",
+   "slot": "nomad-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "nvidia-drivers-support",
+   "slot": "nvidia-drivers-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "nvme-control",
+   "slot": "nvme-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ofono",
+   "slot": "ofono",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "opengl",
+     "snap": "brave"
+    },
+    {
+     "plug": "opengl",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "opengl",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "opengl",
+     "snap": "opera"
+    },
+    {
+     "plug": "opengl",
+     "snap": "postman"
+    },
+    {
+     "plug": "opengl",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "opengl",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "opengl",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "opengl",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "opengl",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "opengl",
+   "slot": "opengl",
+   "snap": "snapd"
+  },
+  {
+   "interface": "openvswitch",
+   "slot": "openvswitch",
+   "snap": "snapd"
+  },
+  {
+   "interface": "openvswitch-support",
+   "slot": "openvswitch-support",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "optical-drive",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "optical-drive",
+   "slot": "optical-drive",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "packagekit-control",
+     "snap": "snap-store"
+    }
+   ],
+   "interface": "packagekit-control",
+   "slot": "packagekit-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "password-manager-service",
+   "slot": "password-manager-service",
+   "snap": "snapd"
+  },
+  {
+   "interface": "pcscd",
+   "slot": "pcscd",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "dot-config-aacs",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "personal-files",
+   "slot": "personal-files",
+   "snap": "snapd"
+  },
+  {
+   "interface": "physical-memory-control",
+   "slot": "physical-memory-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "physical-memory-observe",
+   "slot": "physical-memory-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "pipewire",
+   "slot": "pipewire",
+   "snap": "snapd"
+  },
+  {
+   "interface": "podman",
+   "slot": "podman",
+   "snap": "snapd"
+  },
+  {
+   "interface": "polkit",
+   "slot": "polkit",
+   "snap": "snapd"
+  },
+  {
+   "interface": "power-control",
+   "slot": "power-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ppp",
+   "slot": "ppp",
+   "snap": "snapd"
+  },
+  {
+   "interface": "process-control",
+   "slot": "process-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ptp",
+   "slot": "ptp",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "pulseaudio",
+     "snap": "brave"
+    },
+    {
+     "plug": "pulseaudio",
+     "snap": "opera"
+    }
+   ],
+   "interface": "pulseaudio",
+   "slot": "pulseaudio",
+   "snap": "snapd"
+  },
+  {
+   "interface": "qualcomm-ipc-router",
+   "slot": "qualcomm-ipc-router",
+   "snap": "snapd"
+  },
+  {
+   "interface": "raw-input",
+   "slot": "raw-input",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "raw-usb",
+     "snap": "cups"
+    }
+   ],
+   "interface": "raw-usb",
+   "slot": "raw-usb",
+   "snap": "snapd"
+  },
+  {
+   "interface": "remoteproc",
+   "slot": "remoteproc",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "removable-media",
+     "snap": "brave"
+    },
+    {
+     "plug": "removable-media",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "removable-media",
+     "snap": "opera"
+    },
+    {
+     "plug": "removable-media",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "removable-media",
+   "slot": "removable-media",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ros-opt-data",
+   "slot": "ros-opt-data",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ros-snapd-support",
+   "slot": "ros-snapd-support",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "screen-inhibit-control",
+     "snap": "brave"
+    },
+    {
+     "plug": "screen-inhibit-control",
+     "snap": "opera"
+    },
+    {
+     "plug": "screen-inhibit-control",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "screen-inhibit-control",
+   "slot": "screen-inhibit-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "screencast-legacy",
+   "slot": "screencast-legacy",
+   "snap": "snapd"
+  },
+  {
+   "interface": "scsi-generic",
+   "slot": "scsi-generic",
+   "snap": "snapd"
+  },
+  {
+   "interface": "sd-control",
+   "slot": "sd-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "shared-memory",
+   "slot": "shared-memory",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "shutdown",
+     "snap": "firmware-updater"
+    }
+   ],
+   "interface": "shutdown",
+   "slot": "shutdown",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "snap-fde-control",
+     "snap": "desktop-security-center"
+    }
+   ],
+   "interface": "snap-fde-control",
+   "slot": "snap-fde-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "snap-interfaces-requests-control",
+     "snap": "prompting-client"
+    }
+   ],
+   "interface": "snap-interfaces-requests-control",
+   "slot": "snap-interfaces-requests-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "snap-refresh-control",
+   "slot": "snap-refresh-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "snap-refresh-observe",
+     "snap": "snapd-desktop-integration"
+    }
+   ],
+   "interface": "snap-refresh-observe",
+   "slot": "snap-refresh-observe",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "snap-themes-control",
+     "snap": "snapd-desktop-integration"
+    }
+   ],
+   "interface": "snap-themes-control",
+   "slot": "snap-themes-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "snapd-control",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "snapd-control",
+     "snap": "snap-store"
+    }
+   ],
+   "interface": "snapd-control",
+   "slot": "snapd-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ssh-keys",
+   "slot": "ssh-keys",
+   "snap": "snapd"
+  },
+  {
+   "interface": "ssh-public-keys",
+   "slot": "ssh-public-keys",
+   "snap": "snapd"
+  },
+  {
+   "interface": "steam-support",
+   "slot": "steam-support",
+   "snap": "snapd"
+  },
+  {
+   "interface": "system-backup",
+   "slot": "system-backup",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "etc-cups",
+     "snap": "cups"
+    },
+    {
+     "plug": "snap",
+     "snap": "snapd-desktop-integration"
+    }
+   ],
+   "interface": "system-files",
+   "slot": "system-files",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "system-observe",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "system-observe",
+     "snap": "hwctl"
+    }
+   ],
+   "interface": "system-observe",
+   "slot": "system-observe",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "system-packages-doc",
+     "snap": "brave"
+    }
+   ],
+   "interface": "system-packages-doc",
+   "slot": "system-packages-doc",
+   "snap": "snapd"
+  },
+  {
+   "interface": "system-source-code",
+   "slot": "system-source-code",
+   "snap": "snapd"
+  },
+  {
+   "interface": "system-trace",
+   "slot": "system-trace",
+   "snap": "snapd"
+  },
+  {
+   "interface": "tee",
+   "slot": "tee",
+   "snap": "snapd"
+  },
+  {
+   "interface": "time-control",
+   "slot": "time-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "timeserver-control",
+   "slot": "timeserver-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "timezone-control",
+   "slot": "timezone-control",
+   "snap": "snapd"
+  },
+  {
+   "interface": "tpm",
+   "slot": "tpm",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "u2f-devices",
+     "snap": "brave"
+    },
+    {
+     "plug": "u2f-devices",
+     "snap": "opera"
+    }
+   ],
+   "interface": "u2f-devices",
+   "slot": "u2f-devices",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "ubuntu-drivers-observe",
+     "snap": "snap-store"
+    }
+   ],
+   "interface": "ubuntu-drivers-observe",
+   "slot": "ubuntu-drivers-observe",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "ubuntu-pro-control",
+     "snap": "desktop-security-center"
+    }
+   ],
+   "interface": "ubuntu-pro-control",
+   "slot": "ubuntu-pro-control",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "udisks2",
+     "snap": "firmware-updater"
+    }
+   ],
+   "interface": "udisks2",
+   "slot": "udisks2",
+   "snap": "snapd"
+  },
+  {
+   "interface": "uhid",
+   "slot": "uhid",
+   "snap": "snapd"
+  },
+  {
+   "interface": "uinput",
+   "slot": "uinput",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "unity7",
+     "snap": "brave"
+    },
+    {
+     "plug": "unity7",
+     "snap": "opera"
+    },
+    {
+     "plug": "unity7",
+     "snap": "postman"
+    },
+    {
+     "plug": "unity7",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "unity7",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "unity7",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "unity7",
+   "slot": "unity7",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "upower-observe",
+     "snap": "brave"
+    },
+    {
+     "plug": "upower-observe",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "upower-observe",
+     "snap": "opera"
+    }
+   ],
+   "interface": "upower-observe",
+   "slot": "upower-observe",
+   "snap": "snapd"
+  },
+  {
+   "interface": "userns",
+   "slot": "userns",
+   "snap": "snapd"
+  },
+  {
+   "interface": "vcio",
+   "slot": "vcio",
+   "snap": "snapd"
+  },
+  {
+   "interface": "vsock-guest",
+   "slot": "vsock-guest",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "wayland",
+     "snap": "brave"
+    },
+    {
+     "plug": "wayland",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "wayland",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "wayland",
+     "snap": "opera"
+    },
+    {
+     "plug": "wayland",
+     "snap": "postman"
+    },
+    {
+     "plug": "wayland",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "wayland",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "wayland",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "wayland",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "wayland",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "wayland",
+   "slot": "wayland",
+   "snap": "snapd"
+  },
+  {
+   "connections": [
+    {
+     "plug": "x11",
+     "snap": "brave"
+    },
+    {
+     "plug": "x11",
+     "snap": "desktop-security-center"
+    },
+    {
+     "plug": "x11",
+     "snap": "firmware-updater"
+    },
+    {
+     "plug": "x11",
+     "snap": "opera"
+    },
+    {
+     "plug": "x11",
+     "snap": "prompting-client"
+    },
+    {
+     "plug": "x11",
+     "snap": "qbittorrent-arnatious"
+    },
+    {
+     "plug": "x11",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "x11",
+     "snap": "snapd-desktop-integration"
+    },
+    {
+     "plug": "x11",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "x11",
+   "slot": "x11",
+   "snap": "snapd"
+  },
+  {
+   "interface": "xdg-portal-permission-store",
+   "slot": "xdg-portal-permission-store",
+   "snap": "snapd"
+  },
+  {
+   "interface": "xilinx-dma",
+   "slot": "xilinx-dma",
+   "snap": "snapd"
+  },
+  {
+   "apps": [
+    "snapd-desktop-integration"
+   ],
+   "attrs": {
+    "bus": "session",
+    "name": "io.snapcraft.SnapDesktopIntegration"
+   },
+   "interface": "dbus",
+   "slot": "snapd-desktop-integration",
+   "snap": "snapd-desktop-integration"
+  },
+  {
+   "apps": [
+    "vlc"
+   ],
+   "interface": "mpris",
+   "slot": "mpris",
+   "snap": "vlc"
+  }
+ ]
+}

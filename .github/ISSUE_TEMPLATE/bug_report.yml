@@ -1,0 +1,23 @@
+name: Bug report
+description: A crash, an error message, or a command that misbehaves
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The command you ran and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Full output
+      render: text
+  - type: textarea
+    id: env
+    attributes:
+      label: Ubuntu version, `snap version`, `snap-orphans --version`, how you installed it (wget, pipx, .deb)
+      render: text
+    validations:
+      required: true

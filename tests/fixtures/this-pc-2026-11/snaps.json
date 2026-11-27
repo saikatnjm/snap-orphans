@@ -1,0 +1,1824 @@
+[
+ {
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://github.com/snapcore/core18/issues",
+  "description": "Base snaps are a specific type of snap that include libraries and dependencies common to many applications. They provide a consistent and reliable execution environment for the snap packages that use them.\n\nThe core18 base snap provides a runtime environment based on Ubuntu 18.04 LTS (Bionic Beaver).\n\nOther Ubuntu environment base snaps include:\n-   Core 20: <https://snapcraft.io/core20>\n-   Core 22: <https://snapcraft.io/core22>\u00a0\n-   Core 24: <https://snapcraft.io/core24>\n\n**Using a base snap**\n\nBase snaps are installed automatically when a snap package requires them. Only one of each type of base snap is ever installed.\n\nManually removing a base snap may affect the stability of your system.\n\n**Building snaps with core18**\n\nSnap developers can use this base in their own snaps by adding the following to the snap's snapcraft.yaml:\n\n    base: core18\n\n**Additional Information**\n\nFor more details, and guidance on using base snaps, see our documentation: <https://snapcraft.io/docs/base-snaps>",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/core18/icon",
+  "id": "CSO04Jhav2yK0uz97cr0ipQRyqg0qQL6",
+  "ignore-validation": false,
+  "install-date": "2026-11-11T00:49:36.878778261+06:00",
+  "installed-size": 58212352,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://github.com/snapcore/core18/issues"
+   ],
+   "source": [
+    "https://github.com/snapcore/core18"
+   ],
+   "website": [
+    "https://snapcraft.io"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/core18_3267.snap",
+  "name": "core18",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "3267",
+  "status": "active",
+  "summary": "Snap runtime environment",
+  "title": "Core 18 base snap",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "20261023",
+  "website": "https://snapcraft.io"
+ },
+ {
+  "base": "bare",
+  "channel": "",
+  "confinement": "strict",
+  "contact": "",
+  "description": "A snap that exports the GTK and icon themes used on various Linux distros.\n",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "id": "jZLfBRzf1cYlYysIjD2bwSzNtngY0qit",
+  "ignore-validation": false,
+  "install-date": "2026-08-26T11:34:52+06:00",
+  "installed-size": 96141312,
+  "jailmode": false,
+  "mounted-from": "/var/lib/snapd/snaps/gtk-common-themes_1535.snap",
+  "name": "gtk-common-themes",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "1535",
+  "status": "active",
+  "summary": "All the (common) themes",
+  "tracking-channel": "latest/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0.1-81-g442e511"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/brave_brave.desktop",
+    "name": "brave",
+    "snap": "brave"
+   }
+  ],
+  "base": "core22",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://community.brave.app/",
+  "description": "The new Brave browser automatically blocks ads and trackers, making it faster and safer than your current browser. This package is official.",
+  "developer": "brave",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/brave/icon",
+  "id": "uE3hSmGE91m9MpbDEnUWi2vpeumH6gmv",
+  "ignore-validation": false,
+  "installed-size": 242147328,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://community.brave.app/"
+   ],
+   "issues": [
+    "https://github.com/brave/brave-browser/issues"
+   ],
+   "source": [
+    "https://github.com/brave/brave-core"
+   ],
+   "website": [
+    "https://brave.com"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/brave_711.snap",
+  "name": "brave",
+  "private": false,
+  "publisher": {
+   "display-name": "Brave Software",
+   "id": "3exK2AGZeFDA5Qf9UIhBh3BUgeWE475y",
+   "username": "brave",
+   "validation": "verified"
+  },
+  "revision": "711",
+  "status": "installed",
+  "summary": "Browse faster and safer with Brave.",
+  "title": "brave",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "1.100.58",
+  "website": "https://brave.com"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/brave_brave.desktop",
+    "name": "brave",
+    "snap": "brave"
+   }
+  ],
+  "base": "core22",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://community.brave.app/",
+  "description": "The new Brave browser automatically blocks ads and trackers, making it faster and safer than your current browser. This package is official.",
+  "developer": "brave",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/brave/icon",
+  "id": "uE3hSmGE91m9MpbDEnUWi2vpeumH6gmv",
+  "ignore-validation": false,
+  "install-date": "2026-11-25T05:22:43.097503562+06:00",
+  "installed-size": 242159616,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://community.brave.app/"
+   ],
+   "issues": [
+    "https://github.com/brave/brave-browser/issues"
+   ],
+   "source": [
+    "https://github.com/brave/brave-core"
+   ],
+   "website": [
+    "https://brave.com"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/brave_713.snap",
+  "name": "brave",
+  "private": false,
+  "publisher": {
+   "display-name": "Brave Software",
+   "id": "3exK2AGZeFDA5Qf9UIhBh3BUgeWE475y",
+   "username": "brave",
+   "validation": "verified"
+  },
+  "revision": "713",
+  "status": "active",
+  "summary": "Browse faster and safer with Brave.",
+  "title": "brave",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "1.100.59",
+  "website": "https://brave.com"
+ },
+ {
+  "apps": [
+   {
+    "name": "hwctl",
+    "snap": "hwctl"
+   },
+   {
+    "daemon": "simple",
+    "daemon-scope": "system",
+    "name": "hwctl-daemon",
+    "snap": "hwctl"
+   }
+  ],
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://github.com/canonical/hardware-api/issues",
+  "description": "`hwctl` is a `hwlib` backed CLI tool for collecting and sending hardware\ninformation to a Hardware API server to find certification status of device models.\n\nThe production deployment of the Hardware API server is available at\nhttps://hw.ubuntu.com.\n\nYou can view the Hardware API OpenAPI schema at\nhttps://canonical.github.io/hardware-api/.\n",
+  "developer": "ce-certification-qa",
+  "devmode": false,
+  "grade": "stable",
+  "id": "9gTfXKJi0rgBnay9fPx90keffqR2l9fX",
+  "ignore-validation": false,
+  "installed-size": 1581056,
+  "jailmode": false,
+  "license": "GPL-3.0-only",
+  "links": {
+   "contact": [
+    "https://github.com/canonical/hardware-api/issues"
+   ],
+   "issues": [
+    "https://github.com/canonical/hardware-api/issues"
+   ],
+   "source": [
+    "https://github.com/canonical/hardware-api/tree/main/client"
+   ],
+   "website": [
+    "https://github.com/canonical/hardware-api",
+    "https://canonical.github.io/hardware-api",
+    "https://hw.ubuntu.com"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/hwctl_131.snap",
+  "name": "hwctl",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical Certification Team",
+   "id": "Euf8YO6waprpTXVrREuDw8ODHNIACTwi",
+   "username": "ce-certification-qa",
+   "validation": "unproven"
+  },
+  "revision": "131",
+  "status": "installed",
+  "summary": "Canonical Certified Hardware API Client",
+  "title": "hwctl",
+  "tracking-channel": "latest/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0.11.1",
+  "website": "https://github.com/canonical/hardware-api"
+ },
+ {
+  "apps": [
+   {
+    "name": "hwctl",
+    "snap": "hwctl"
+   },
+   {
+    "activators": [
+     {
+      "Active": true,
+      "Enabled": true,
+      "Name": "hwctl-socket",
+      "Type": "socket",
+      "active": true,
+      "enabled": true,
+      "name": "hwctl-socket",
+      "type": "socket"
+     }
+    ],
+    "daemon": "simple",
+    "daemon-scope": "system",
+    "enabled": true,
+    "name": "hwctl-daemon",
+    "snap": "hwctl"
+   }
+  ],
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://github.com/canonical/hardware-api/issues",
+  "description": "`hwctl` is a `hwlib` backed CLI tool for collecting and sending hardware\ninformation to a Hardware API server to find certification status of device models.\n\nThe production deployment of the Hardware API server is available at\nhttps://hw.ubuntu.com.\n\nYou can view the Hardware API OpenAPI schema at\nhttps://canonical.github.io/hardware-api/.\n",
+  "developer": "ce-certification-qa",
+  "devmode": false,
+  "grade": "stable",
+  "id": "9gTfXKJi0rgBnay9fPx90keffqR2l9fX",
+  "ignore-validation": false,
+  "install-date": "2026-11-27T01:12:14.59780644+06:00",
+  "installed-size": 1572864,
+  "jailmode": false,
+  "license": "GPL-3.0-only",
+  "links": {
+   "contact": [
+    "https://github.com/canonical/hardware-api/issues"
+   ],
+   "issues": [
+    "https://github.com/canonical/hardware-api/issues"
+   ],
+   "source": [
+    "https://github.com/canonical/hardware-api/tree/main/client"
+   ],
+   "website": [
+    "https://github.com/canonical/hardware-api",
+    "https://canonical.github.io/hardware-api",
+    "https://hw.ubuntu.com"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/hwctl_146.snap",
+  "name": "hwctl",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical Certification Team",
+   "id": "Euf8YO6waprpTXVrREuDw8ODHNIACTwi",
+   "username": "ce-certification-qa",
+   "validation": "unproven"
+  },
+  "revision": "146",
+  "status": "active",
+  "summary": "Canonical Certified Hardware API Client",
+  "title": "hwctl",
+  "tracking-channel": "latest/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0.11.1",
+  "website": "https://github.com/canonical/hardware-api"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/qbittorrent-arnatious_qbittorrent.desktop",
+    "name": "qbittorrent",
+    "snap": "qbittorrent-arnatious"
+   }
+  ],
+  "base": "core20",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://github.com/Arnatious/qbittorrent-snap",
+  "description": "qBittorrent is a full featured FOSS alternative to uTorrent.\n\nWith a lightweight, Qt based client, built in search engine, built in Bittorrent extensions, and advanced network management tools, qBittorrent is the best client available.\n\nBug tracker for this (unofficial) snap: https://github.com/Arnatious/qbittorrent-snap",
+  "developer": "arnatious",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/qbittorrent-arnatious/icon",
+  "id": "a8Vf8js6KpiaPPYBZrfDRnflhzqWysuX",
+  "ignore-validation": false,
+  "install-date": "2026-11-25T09:19:26.632069359+06:00",
+  "installed-size": 153587712,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://github.com/Arnatious/qbittorrent-snap"
+   ],
+   "website": [
+    "https://www.qbittorrent.org/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/qbittorrent-arnatious_86.snap",
+  "name": "qbittorrent-arnatious",
+  "private": false,
+  "publisher": {
+   "display-name": "Ted Kern",
+   "id": "jYmYD0w3r14a1C0iEZDWvZLf8wyXDf0B",
+   "username": "arnatious",
+   "validation": "unproven"
+  },
+  "revision": "86",
+  "status": "active",
+  "summary": "A free and lightweight torrent client",
+  "title": "qBittorrent",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "release-4.3.9",
+  "website": "https://www.qbittorrent.org/"
+ },
+ {
+  "apps": [
+   {
+    "daemon": "dbus",
+    "daemon-scope": "user",
+    "desktop-file": "/var/lib/snapd/desktop/applications/snap-store_packagekit-session-installer.desktop",
+    "name": "packagekit-session-installer",
+    "snap": "snap-store"
+   },
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/snap-store_show-updates.desktop",
+    "name": "show-updates",
+    "snap": "snap-store"
+   },
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/snap-store_snap-store.desktop",
+    "name": "snap-store",
+    "snap": "snap-store"
+   }
+  ],
+  "base": "core24",
+  "channel": "2/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "The App Center showcases featured and popular applications with useful descriptions, ratings, and screenshots.\n\nApps can be found either through browsing categories or by searching.\n\nThe App Center can also be used to update apps, switch channels, and view and submit ratings.\n\nIn older Ubuntu releases, the App Center is called Snap Store and is based on GNOME Software.",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/snap-store/icon",
+  "id": "gjf3IPXoRiipCu9K0kVu52f0H56fIksg",
+  "ignore-validation": false,
+  "installed-size": 12283904,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/ubuntu/app-center/issues"
+   ],
+   "source": [
+    "https://github.com/ubuntu/app-center"
+   ],
+   "website": [
+    "https://snapcraft.io/store"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/snap-store_1489.snap",
+  "name": "snap-store",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "1489",
+  "status": "installed",
+  "summary": "Discover, install and manage Linux apps",
+  "title": "App Center",
+  "tracking-channel": "2/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0+git.476c121a",
+  "website": "https://snapcraft.io/store"
+ },
+ {
+  "apps": [
+   {
+    "activators": [
+     {
+      "Active": true,
+      "Enabled": true,
+      "Name": "org.freedesktop.PackageKit",
+      "Type": "dbus",
+      "active": true,
+      "enabled": true,
+      "name": "org.freedesktop.PackageKit",
+      "type": "dbus"
+     }
+    ],
+    "daemon": "dbus",
+    "daemon-scope": "user",
+    "desktop-file": "/var/lib/snapd/desktop/applications/snap-store_packagekit-session-installer.desktop",
+    "enabled": true,
+    "name": "packagekit-session-installer",
+    "snap": "snap-store"
+   },
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/snap-store_show-updates.desktop",
+    "name": "show-updates",
+    "snap": "snap-store"
+   },
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/snap-store_snap-store.desktop",
+    "name": "snap-store",
+    "snap": "snap-store"
+   }
+  ],
+  "base": "core24",
+  "channel": "2/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "The App Center showcases featured and popular applications with useful descriptions, ratings, and screenshots.\n\nApps can be found either through browsing categories or by searching.\n\nThe App Center can also be used to update apps, switch channels, and view and submit ratings.\n\nIn older Ubuntu releases, the App Center is called Snap Store and is based on GNOME Software.",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/snap-store/icon",
+  "id": "gjf3IPXoRiipCu9K0kVu52f0H56fIksg",
+  "ignore-validation": false,
+  "install-date": "2026-11-23T21:41:38.341872493+06:00",
+  "installed-size": 12443648,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/ubuntu/app-center/issues"
+   ],
+   "source": [
+    "https://github.com/ubuntu/app-center"
+   ],
+   "website": [
+    "https://snapcraft.io/store"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/snap-store_1509.snap",
+  "name": "snap-store",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "1509",
+  "status": "active",
+  "summary": "Discover, install and manage Linux apps",
+  "title": "App Center",
+  "tracking-channel": "2/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0+git.319ac514",
+  "website": "https://snapcraft.io/store"
+ },
+ {
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://bugs.launchpad.net/snapd",
+  "description": "Install, configure, refresh and remove snap packages. Snaps are\n'universal' packages that work across many different Linux systems,\nenabling secure distribution of the latest apps and utilities for\ncloud, servers, desktops and the internet of things.\n\nStart with 'snap list' to see installed snaps.",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/snapd/icon",
+  "id": "PMrrV4ml8uWuEUDBT8dSGnKUYbevVhc4",
+  "ignore-validation": false,
+  "install-date": "2026-11-04T03:07:53.997955062+06:00",
+  "installed-size": 34091008,
+  "jailmode": false,
+  "license": "GPL-3.0",
+  "links": {
+   "contact": [
+    "https://bugs.launchpad.net/snapd"
+   ],
+   "website": [
+    "https://snapcraft.io"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/snapd_28332.snap",
+  "name": "snapd",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "28332",
+  "status": "active",
+  "summary": "Daemon and tooling that enable snap packages",
+  "title": "snapd",
+  "tracking-channel": "latest/stable",
+  "type": "snapd",
+  "version": "2.78",
+  "website": "https://snapcraft.io"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/sublime-text_subl.desktop",
+    "name": "subl",
+    "snap": "sublime-text"
+   }
+  ],
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "classic",
+  "contact": "https://github.com/snapcrafters/sublime-text/issues",
+  "description": "Sublime Text is a powerful multi-platform text editor with a clean, modern user interface.\nBringing wide support for programming languages, extensions, syntax-based features and many other useful features alongside low resource usage, Sublime Text proves itself to be a very competent solution for a vast set of environments and applications.\nThe software may be downloaded and evaluated for free, however a license must be purchased for continued use.\n\n  **Authors**\n\nThis snap is maintained by the Snapcrafters community, and is not necessarily endorsed or officially maintained by the upstream developers.\n",
+  "developer": "snapcrafters",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/sublime-text/icon",
+  "id": "2kOIsSRmQ7zjpIxzZDpoXaZOVejqaGOT",
+  "ignore-validation": false,
+  "install-date": "2026-11-15T01:01:19.002023542+06:00",
+  "installed-size": 134782976,
+  "jailmode": false,
+  "license": "Proprietary",
+  "links": {
+   "contact": [
+    "https://github.com/snapcrafters/sublime-text/issues"
+   ],
+   "issues": [
+    "https://github.com/snapcrafters/sublime-text/issues"
+   ],
+   "source": [
+    "https://github.com/snapcrafters/sublime-text"
+   ],
+   "website": [
+    "https://www.sublimetext.com/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/sublime-text_270.snap",
+  "name": "sublime-text",
+  "private": false,
+  "publisher": {
+   "display-name": "Snapcrafters",
+   "id": "eEoV9TnaNkCzfJBu9SRhr2678vzyYV43",
+   "username": "snapcrafters",
+   "validation": "starred"
+  },
+  "revision": "270",
+  "status": "active",
+  "summary": "A sophisticated text editor for code, markup and prose.",
+  "title": "Sublime Text",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "4215",
+  "website": "https://www.sublimetext.com/"
+ },
+ {
+  "channel": "",
+  "confinement": "strict",
+  "contact": "",
+  "description": "",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "",
+  "id": "EISPgh06mRh1vordZY9OZ34QHdd7OrdR",
+  "ignore-validation": false,
+  "install-date": "2026-08-26T11:34:41+06:00",
+  "installed-size": 4096,
+  "jailmode": false,
+  "mounted-from": "/var/lib/snapd/snaps/bare_5.snap",
+  "name": "bare",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "5",
+  "status": "active",
+  "summary": "Empty base snap, useful for testing and fully statically linked snaps",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "channel": "stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Base snaps are a specific type of snap that include libraries and dependencies common to many applications. They provide a consistent and reliable execution environment for the snap packages that use them.\n\nThe core22 base snap provides a runtime environment based on Ubuntu 22.04 LTS (Jammy Jellyfish).\n\nOther Ubuntu environment base snaps include:\n-   Core 18: <https://snapcraft.io/core18>\n-   Core 20: <https://snapcraft.io/core20> \n-   Core 24: <https://snapcraft.io/core24>\n\n**Using a base snap**\n\nBase snaps are installed automatically when a snap package requires them. Only one of each type of base snap is ever installed.\n\nManually removing a base snap may affect the stability of your system.\n\n**Building snaps with core22**\n\nSnap developers can use this base in their own snaps by adding the following to the snap's snapcraft.yaml:\n\n    base: core22\n\n**Additional Information***\n\nFor more details, and guidance on using base snaps, see our documentation: <https://snapcraft.io/docs/base-snaps>",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/core22/icon",
+  "id": "amcUKQILKXHHTlmSa7NMdnXSx02dNeeT",
+  "ignore-validation": false,
+  "install-date": "2026-09-18T17:37:26.706233883+06:00",
+  "installed-size": 77574144,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/snapcore/core20/issues"
+   ],
+   "source": [
+    "https://github.com/snapcore/core22"
+   ],
+   "website": [
+    "https://snapcraft.io/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/core22_2955.snap",
+  "name": "core22",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "2955",
+  "status": "active",
+  "summary": "Snap runtime environment",
+  "title": "Core 22 base snap",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "20260824",
+  "website": "https://snapcraft.io/"
+ },
+ {
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Base snaps are a specific type of snap that include libraries and dependencies common to many applications. They provide a consistent and reliable execution environment for the snap packages that use them.\n\nThe core24 base snap provides a runtime environment based on Ubuntu 24.04 (Noble Numbat).\n\nOther Ubuntu environment base snaps include:\n-   Core 18: <https://snapcraft.io/core18>\n-   Core 20: <https://snapcraft.io/core20> \n-   Core 22: <https://snapcraft.io/core22>\n\n**Using a base snap**\n\nBase snaps are installed automatically when a snap package requires them. Only one of each type of base snap is ever installed.\n\nManually removing a base snap may affect the stability of your system.\n\n**Building snaps with core24**\n\nSnap developers can use this base in their own snaps by adding the following to the snap's snapcraft.yaml:\n\n    base: core24\n\n**Additional Information***\n\nFor more details, and guidance on using base snaps, see our documentation: <https://snapcraft.io/docs/base-snaps>",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/core24/icon",
+  "id": "dwTAh7MZZ01zyriOZErqd1JynQLiOGvM",
+  "ignore-validation": false,
+  "installed-size": 70033408,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/snapcore/core-base/issues"
+   ],
+   "source": [
+    "https://github.com/snapcore/core-base"
+   ],
+   "website": [
+    "https://snapcraft.io/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/core24_2124.snap",
+  "name": "core24",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "2124",
+  "status": "installed",
+  "summary": "Snap runtime environment",
+  "title": "Core 24 base snap",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "20260824",
+  "website": "https://snapcraft.io/"
+ },
+ {
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Base snaps are a specific type of snap that include libraries and dependencies common to many applications. They provide a consistent and reliable execution environment for the snap packages that use them.\n\nThe core24 base snap provides a runtime environment based on Ubuntu 24.04 (Noble Numbat).\n\nOther Ubuntu environment base snaps include:\n-   Core 18: <https://snapcraft.io/core18>\n-   Core 20: <https://snapcraft.io/core20> \n-   Core 22: <https://snapcraft.io/core22>\n\n**Using a base snap**\n\nBase snaps are installed automatically when a snap package requires them. Only one of each type of base snap is ever installed.\n\nManually removing a base snap may affect the stability of your system.\n\n**Building snaps with core24**\n\nSnap developers can use this base in their own snaps by adding the following to the snap's snapcraft.yaml:\n\n    base: core24\n\n**Additional Information***\n\nFor more details, and guidance on using base snaps, see our documentation: <https://snapcraft.io/docs/base-snaps>",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/core24/icon",
+  "id": "dwTAh7MZZ01zyriOZErqd1JynQLiOGvM",
+  "ignore-validation": false,
+  "install-date": "2026-11-26T00:37:21.734714841+06:00",
+  "installed-size": 70086656,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/snapcore/core-base/issues"
+   ],
+   "source": [
+    "https://github.com/snapcore/core-base"
+   ],
+   "website": [
+    "https://snapcraft.io/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/core24_2307.snap",
+  "name": "core24",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "2307",
+  "status": "active",
+  "summary": "Snap runtime environment",
+  "title": "Core 24 base snap",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "20261022",
+  "website": "https://snapcraft.io/"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/opera_opera.desktop",
+    "name": "opera",
+    "snap": "opera"
+   }
+  ],
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Try the Opera browser - now with a built-in ad blocker, battery saver and free VPN.",
+  "developer": "opera-software",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/opera/icon",
+  "id": "AljMvoQbHtnnrka00lIoxHJ6Qhfn0X8m",
+  "ignore-validation": false,
+  "installed-size": 203186176,
+  "jailmode": false,
+  "links": {
+   "website": [
+    "https://www.opera.com/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/opera_521.snap",
+  "name": "opera",
+  "private": false,
+  "publisher": {
+   "display-name": "Opera",
+   "id": "JILUl2YHFAreIPbjDCgh7HDCwDlhnBpd",
+   "username": "opera-software",
+   "validation": "verified"
+  },
+  "revision": "521",
+  "status": "installed",
+  "summary": "Fast, secure, easy-to-use browser",
+  "title": "Opera",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "140.0.6074.36",
+  "website": "https://www.opera.com/"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/opera_opera.desktop",
+    "name": "opera",
+    "snap": "opera"
+   }
+  ],
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Try the Opera browser - now with a built-in ad blocker, battery saver and free VPN.",
+  "developer": "opera-software",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/opera/icon",
+  "id": "AljMvoQbHtnnrka00lIoxHJ6Qhfn0X8m",
+  "ignore-validation": false,
+  "install-date": "2026-11-26T23:04:06.965621876+06:00",
+  "installed-size": 209825792,
+  "jailmode": false,
+  "links": {
+   "website": [
+    "https://www.opera.com/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/opera_522.snap",
+  "name": "opera",
+  "private": false,
+  "publisher": {
+   "display-name": "Opera",
+   "id": "JILUl2YHFAreIPbjDCgh7HDCwDlhnBpd",
+   "username": "opera-software",
+   "validation": "verified"
+  },
+  "revision": "522",
+  "status": "active",
+  "summary": "Fast, secure, easy-to-use browser",
+  "title": "Opera",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "141.0.6089.28",
+  "website": "https://www.opera.com/"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/desktop-security-center_desktop-security-center.desktop",
+    "name": "desktop-security-center",
+    "snap": "desktop-security-center"
+   }
+  ],
+  "base": "core24",
+  "channel": "1/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Enable and manage your Ubuntu Pro subscription to get enterprise-level security. Free for personal use.\n\nGet fine-grained control over how apps access files and folders.\n\nManage disk encryption for keeping your data safe. Check your recovery key or add additional security with a passphrase or a PIN.",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/desktop-security-center/icon",
+  "id": "FppXWunWzuRT2NUT9CwoBPNJNZBYOCk0",
+  "ignore-validation": false,
+  "install-date": "2026-10-02T17:58:17.174194507+06:00",
+  "installed-size": 14929920,
+  "jailmode": false,
+  "license": "GPL-3.0",
+  "links": {
+   "issues": [
+    "https://github.com/canonical/desktop-security-center/issues"
+   ],
+   "source": [
+    "https://github.com/canonical/desktop-security-center"
+   ],
+   "website": [
+    "https://ubuntu.com/security"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/desktop-security-center_206.snap",
+  "name": "desktop-security-center",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "206",
+  "status": "active",
+  "summary": "Easy-to-access security features for Ubuntu Desktop",
+  "title": "Security Center",
+  "tracking-channel": "1/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0+git.4adf2b9",
+  "website": "https://ubuntu.com/security"
+ },
+ {
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://github.com/ubuntu/gnome-sdk/issues",
+  "description": "This snap provides the GNOME 46 stack to other snaps that use it. It shares the base GNOME libraries and desktop integration components through the content interface. This helps reduce the size of snaps and helps developers to easily snap desktop applications.\n\n**For users**\n\nThis snap is automatically installed and removed when needed. **Manually adding or removing this snap is not recommended** and might break things.\n\n* If you are having issues with **snaps** using GNOME, please contact the experts on the Snapcraft forum: https://forum.snapcraft.io/\n* If you want to install the GNOME Desktop Environment, then you are in the wrong place. Please take a look at https://www.gnome.org/ for more information on how to get it.\n\n**For developers**\n\n* The `gnome` extension is the recommended way to use this in your own snap: https://snapcraft.io/docs/gnome-extension\n* You can report issues with this content snap on GitHub: https://github.com/ubuntu/gnome-sdk/issues\n* The source code of this snap is available on GitHub in the `gnome-46-2404` branch: https://github.com/ubuntu/gnome-sdk/tree/gnome-46-2404",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/gnome-46-2404/icon",
+  "id": "ew7OxpbRTxfK7ImpIygRR85lkxvU7Pzt",
+  "ignore-validation": false,
+  "installed-size": 645951488,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://github.com/ubuntu/gnome-sdk/issues"
+   ],
+   "source-code": [
+    "https://github.com/ubuntu/gnome-sdk/tree/gnome-46-2404"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/gnome-46-2404_177.snap",
+  "name": "gnome-46-2404",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "177",
+  "status": "installed",
+  "summary": "Shared GNOME 46 Ubuntu stack",
+  "title": "gnome-46-2404",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "0+git.b31ceab-sdk0+git.ef6f7e9"
+ },
+ {
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://github.com/ubuntu/gnome-sdk/issues",
+  "description": "This snap provides the GNOME 46 stack to other snaps that use it. It shares the base GNOME libraries and desktop integration components through the content interface. This helps reduce the size of snaps and helps developers to easily snap desktop applications.\n\n**For users**\n\nThis snap is automatically installed and removed when needed. **Manually adding or removing this snap is not recommended** and might break things.\n\n* If you are having issues with **snaps** using GNOME, please contact the experts on the Snapcraft forum: https://forum.snapcraft.io/\n* If you want to install the GNOME Desktop Environment, then you are in the wrong place. Please take a look at https://www.gnome.org/ for more information on how to get it.\n\n**For developers**\n\n* The `gnome` extension is the recommended way to use this in your own snap: https://snapcraft.io/docs/gnome-extension\n* You can report issues with this content snap on GitHub: https://github.com/ubuntu/gnome-sdk/issues\n* The source code of this snap is available on GitHub in the `gnome-46-2404` branch: https://github.com/ubuntu/gnome-sdk/tree/gnome-46-2404",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/gnome-46-2404/icon",
+  "id": "ew7OxpbRTxfK7ImpIygRR85lkxvU7Pzt",
+  "ignore-validation": false,
+  "install-date": "2026-11-26T23:02:32.53563259+06:00",
+  "installed-size": 645951488,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://github.com/ubuntu/gnome-sdk/issues"
+   ],
+   "source-code": [
+    "https://github.com/ubuntu/gnome-sdk/tree/gnome-46-2404"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/gnome-46-2404_184.snap",
+  "name": "gnome-46-2404",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "184",
+  "status": "active",
+  "summary": "Shared GNOME 46 Ubuntu stack",
+  "title": "gnome-46-2404",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "0+git.b31ceab-sdk0+git.ef6f7e9"
+ },
+ {
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://forum.snapcraft.io/",
+  "description": "This package provides a chromium-ffmpeg content interface that third-party\nbrowser snaps can connect to to get access to a host of proprietary codecs for\nweb content that they might not be allowed to redistribute themselves.\n",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/chromium-ffmpeg/icon",
+  "id": "XXzVIXswXKHqlUATPqGCj2w2l7BxosS8",
+  "ignore-validation": false,
+  "install-date": "2026-10-30T03:05:50.028176014+06:00",
+  "installed-size": 6778880,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://forum.snapcraft.io/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/chromium-ffmpeg_124.snap",
+  "name": "chromium-ffmpeg",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "124",
+  "status": "active",
+  "summary": "FFmpeg codecs (free and proprietary) for use by third-party browser snaps",
+  "title": "chromium-ffmpeg",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "Oct02-Aug25-127365-May18-etc"
+ },
+ {
+  "apps": [
+   {
+    "name": "accept",
+    "snap": "cups"
+   },
+   {
+    "name": "cancel",
+    "snap": "cups"
+   },
+   {
+    "daemon": "simple",
+    "daemon-scope": "system",
+    "name": "cups-browsed",
+    "snap": "cups"
+   },
+   {
+    "name": "cupsaccept",
+    "snap": "cups"
+   },
+   {
+    "name": "cupsctl",
+    "snap": "cups"
+   },
+   {
+    "daemon": "simple",
+    "daemon-scope": "system",
+    "name": "cupsd",
+    "snap": "cups"
+   },
+   {
+    "name": "cupsdisable",
+    "snap": "cups"
+   },
+   {
+    "name": "cupsenable",
+    "snap": "cups"
+   },
+   {
+    "name": "cupsfilter",
+    "snap": "cups"
+   },
+   {
+    "name": "cupsreject",
+    "snap": "cups"
+   },
+   {
+    "name": "cupstestppd",
+    "snap": "cups"
+   },
+   {
+    "name": "driverless",
+    "snap": "cups"
+   },
+   {
+    "name": "gs",
+    "snap": "cups"
+   },
+   {
+    "name": "ippeveprinter",
+    "snap": "cups"
+   },
+   {
+    "name": "ippfind",
+    "snap": "cups"
+   },
+   {
+    "name": "ipptool",
+    "snap": "cups"
+   },
+   {
+    "name": "lp",
+    "snap": "cups"
+   },
+   {
+    "name": "lpadmin",
+    "snap": "cups"
+   },
+   {
+    "name": "lpc",
+    "snap": "cups"
+   },
+   {
+    "name": "lpinfo",
+    "snap": "cups"
+   },
+   {
+    "name": "lpoptions",
+    "snap": "cups"
+   },
+   {
+    "name": "lpq",
+    "snap": "cups"
+   },
+   {
+    "name": "lpr",
+    "snap": "cups"
+   },
+   {
+    "name": "lprm",
+    "snap": "cups"
+   },
+   {
+    "name": "lpstat",
+    "snap": "cups"
+   },
+   {
+    "name": "reject",
+    "snap": "cups"
+   }
+  ],
+  "base": "core26",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "mailto:webmaster@openprinting.org",
+  "description": "The official Snap of CUPS, the standard printing environment for Linux operating systems",
+  "developer": "openprinting",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/cups/icon",
+  "id": "m1eQacDdXCthEwWQrESei3Zao3d5gfJF",
+  "ignore-validation": false,
+  "install-date": "2026-11-03T04:57:36.528187723+06:00",
+  "installed-size": 53207040,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "mailto:webmaster@openprinting.org"
+   ],
+   "website": [
+    "http://www.openprinting.org/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/cups_1277.snap",
+  "name": "cups",
+  "private": false,
+  "publisher": {
+   "display-name": "OpenPrinting",
+   "id": "LTqT2FzRuRSUbVW5H27OpuWIyFs3EUKl",
+   "username": "openprinting",
+   "validation": "verified"
+  },
+  "revision": "1277",
+  "status": "active",
+  "summary": "The CUPS Snap - The Printing Stack for Linux",
+  "title": "CUPS",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "2.4.20-1",
+  "website": "http://www.openprinting.org/"
+ },
+ {
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Base snaps are a specific type of snap that include libraries and dependencies common to many applications. They provide a consistent and reliable execution environment for the snap packages that use them.\n\nThe core26 base snap provides a runtime environment based on Ubuntu 26.04 LTS (Resolute Raccoon.\n\nOther Ubuntu environment base snaps include:\n-   Core 20: <https://snapcraft.io/core20> \n-   Core 22: <https://snapcraft.io/core22>\n-   Core 24: <https://snapcraft.io/core24>\n\n**Using a base snap**\n\nBase snaps are installed automatically when a snap package requires them. Only one of each type of base snap is ever installed.\n\nManually removing a base snap may affect the stability of your system.\n\n**Building snaps with core26**\n\nSnap developers can use this base in their own snaps by adding the following to the snap's snapcraft.yaml:\n\n    base: core26\n\n**Additional Information**\n\nFor more details, and guidance on using base snaps, see our documentation: <https://documentation.ubuntu.com/snapcraft/stable/how-to/crafting/specify-a-base/>",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/core26/icon",
+  "id": "cUqM61hRuZAJYmIS898Ux66VY61gBbZf",
+  "ignore-validation": false,
+  "install-date": "2026-11-10T03:14:50.09896366+06:00",
+  "installed-size": 63639552,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/snapcore/core-base/issues"
+   ],
+   "source": [
+    "https://github.com/snapcore/core-base"
+   ],
+   "website": [
+    "https://snapcraft.io/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/core26_750.snap",
+  "name": "core26",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "750",
+  "status": "active",
+  "summary": "Snap runtime environment",
+  "title": "Core 26 base snap",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "20261023",
+  "website": "https://snapcraft.io/"
+ },
+ {
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "KDE Frameworks are addons and useful extensions to Qt",
+  "developer": "kde",
+  "devmode": false,
+  "grade": "stable",
+  "id": "kvNmVu4h6kL6NMJjXqPyvG3K3EhDO1S9",
+  "ignore-validation": false,
+  "install-date": "2026-11-06T11:31:16.626494855+06:00",
+  "installed-size": 1744183296,
+  "jailmode": false,
+  "mounted-from": "/var/lib/snapd/snaps/kf6-core24_69.snap",
+  "name": "kf6-core24",
+  "private": false,
+  "publisher": {
+   "display-name": "KDE",
+   "id": "2rsYZu6kqYVFsSejExu4YENdXQEO40Xb",
+   "username": "kde",
+   "validation": "verified"
+  },
+  "revision": "69",
+  "status": "active",
+  "summary": "KDE Frameworks 6",
+  "title": "kf6-core24",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "6.11.2-6.31.0-6.7.5-26.08.2"
+ },
+ {
+  "apps": [
+   {
+    "daemon": "simple",
+    "daemon-scope": "system",
+    "name": "component-monitor",
+    "snap": "mesa-2404"
+   }
+  ],
+  "base": "core24",
+  "channel": "",
+  "confinement": "strict",
+  "contact": "https://github.com/canonical/mesa-2404/issues",
+  "description": "A content snap containing the mesa libraries and drivers for `base: core24` snaps.\n\nIt supports a broad range of hardware through the Mesa stack as well as Nvidia\ndrivers installed from your distribution through the native SnapD support.\n\nTo make use of this snap in your application, allowing for GPU acceleration on\na broader set of hardware without including the drivers in your snap, refer to the\ndocumentation below:\n\nhttps://mir-server.io/docs/the-gpu-2404-snap-interface\n",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "id": "HyhSEBPv3vHsW6uOHkQR384NgI7S6zpj",
+  "ignore-validation": false,
+  "install-date": "2026-08-26T11:34:56+06:00",
+  "installed-size": 421507072,
+  "jailmode": false,
+  "license": "MIT",
+  "links": {
+   "contact": [
+    "https://github.com/canonical/mesa-2404/issues"
+   ],
+   "source-code": [
+    "https://github.com/canonical/mesa-2404"
+   ],
+   "website": [
+    "https://github.com/canonical/mesa-2404"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/mesa-2404_1839.snap",
+  "name": "mesa-2404",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "1839",
+  "status": "active",
+  "summary": "Mesa libraries for core24 snaps",
+  "tracking-channel": "latest/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "25.2.8-snap288",
+  "website": "https://github.com/canonical/mesa-2404"
+ },
+ {
+  "apps": [
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/postman_postman.desktop",
+    "name": "postman",
+    "snap": "postman"
+   }
+  ],
+  "base": "core18",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://www.postman.com/contact-us",
+  "description": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs -- faster. Over 30 million developers and 500,000 organizations use Postman, which is available for Mac OS X, Windows, Linux, and Chrome users.",
+  "developer": "postman-inc",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/postman/icon",
+  "id": "fFcOtEEF4EdyYb95IUE5Isy28tICYMLf",
+  "ignore-validation": false,
+  "install-date": "2026-09-18T17:39:53.096580085+06:00",
+  "installed-size": 182878208,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://www.postman.com/contact-us"
+   ],
+   "website": [
+    "https://www.postman.com"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/postman_360.snap",
+  "name": "postman",
+  "private": false,
+  "publisher": {
+   "display-name": "Postman, Inc.",
+   "id": "XoCRjdDV97FglcaHqDPg6sM7aUzZMIg6",
+   "username": "postman-inc",
+   "validation": "verified"
+  },
+  "revision": "360",
+  "status": "active",
+  "summary": "API Development Environment",
+  "title": "Postman",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "11.71.7",
+  "website": "https://www.postman.com"
+ },
+ {
+  "apps": [
+   {
+    "common-id": "org.videolan.vlc",
+    "desktop-file": "/var/lib/snapd/desktop/applications/vlc_vlc.desktop",
+    "name": "vlc",
+    "snap": "vlc"
+   }
+  ],
+  "base": "core24",
+  "channel": "latest/stable",
+  "common-ids": [
+   "org.videolan.vlc"
+  ],
+  "confinement": "strict",
+  "contact": "https://www.videolan.org/support/",
+  "description": "VLC is a free and open source cross-platform multimedia player and framework\nthat plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various\nstreaming protocols.\n\nSimple, fast and powerful\n\n* **Plays everything** : Files, Discs, Webcams\u00b9, Devices and Streams.\n* **Plays most codecs with no codec packs needed**: MPEG-2, MPEG-4, H.264, MKV, WebM, WMV, MP3...\n* **Completely Free** : no spyware, no ads and no user tracking.\n\n_1) Camera and microphone access are required for recording features._",
+  "developer": "videolan",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/vlc/icon",
+  "id": "RT9mcUhVsRYrDLG8qnvGiy26NKvv6Qkd",
+  "ignore-validation": false,
+  "install-date": "2026-10-01T20:47:31.112144724+06:00",
+  "installed-size": 277643264,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://www.videolan.org/support/"
+   ],
+   "donations": [
+    "https://videolan.org/contribute.html"
+   ],
+   "issues": [
+    "https://code.videolan.org/videolan/vlc/-/work_items"
+   ],
+   "source": [
+    "https://code.videolan.org/videolan/vlc"
+   ],
+   "website": [
+    "https://www.videolan.org/vlc/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/vlc_4472.snap",
+  "name": "vlc",
+  "private": false,
+  "publisher": {
+   "display-name": "VideoLAN",
+   "id": "yBzXLuxwoWh5b2tgI8gxjziVNEHLm64z",
+   "username": "videolan",
+   "validation": "verified"
+  },
+  "revision": "4472",
+  "status": "active",
+  "summary": "The ultimate media player",
+  "title": "VLC",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "3.0.24-rc1",
+  "website": "https://www.videolan.org/vlc/"
+ },
+ {
+  "base": "core22",
+  "channel": "stable",
+  "confinement": "strict",
+  "contact": "https://github.com/ubuntu/gnome-sdk/issues",
+  "description": "This snap provides the GNOME 42 stack to other snaps that use it. It shares the base GNOME libraries and desktop integration components through the content interface. This helps reduce the size of snaps and helps developers to easily snap desktop applications.\n\n**For users**\n\nThis snap is automatically installed and removed when needed. **Manually adding or removing this snap is not recommended** and might break things.\n\n* If you are having issues with **snaps** using GNOME, please contact the experts on the Snapcraft forum: https://forum.snapcraft.io/\n* If you want to install the GNOME Desktop Environment, then you are in the wrong place. Please take a look at https://www.gnome.org/ for more information on how to get it.\n\n**For developers**\n\n* The `gnome` extension is the recommended way to use this in your own snap: https://snapcraft.io/docs/gnome-extension\n* You can report issues with this content snap on GitHub: https://github.com/ubuntu/gnome-sdk/issues\n* The source code of this snap is available on GitHub in the `gnome-42-2204` branch: https://github.com/ubuntu/gnome-sdk/tree/gnome-42-2204\n",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/gnome-42-2204/icon",
+  "id": "lATO8HzwVvrAPrlZRAWpfyrJKlAJrZS3",
+  "ignore-validation": false,
+  "install-date": "2026-09-28T23:22:44.115941419+06:00",
+  "installed-size": 557309952,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://github.com/ubuntu/gnome-sdk/issues"
+   ],
+   "source": [
+    "https://github.com/ubuntu/gnome-sdk/tree/gnome-42-2204"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/gnome-42-2204_263.snap",
+  "name": "gnome-42-2204",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "263",
+  "status": "active",
+  "summary": "Shared GNOME 42 Ubuntu stack",
+  "title": "gnome-42-2204",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "0+git.4982e7b-sdk0+git.69b626a"
+ },
+ {
+  "apps": [
+   {
+    "common-id": "code.desktop",
+    "desktop-file": "/var/lib/snapd/desktop/applications/code_code.desktop",
+    "name": "code",
+    "snap": "code"
+   },
+   {
+    "name": "url-handler",
+    "snap": "code"
+   }
+  ],
+  "base": "core20",
+  "channel": "latest/stable",
+  "common-ids": [
+   "code.desktop"
+  ],
+  "confinement": "classic",
+  "contact": "https://twitter.com/code",
+  "description": "Visual Studio Code is a new choice of tool that combines the\nsimplicity of a code editor with what developers need for the core\nedit-build-debug cycle.\n",
+  "developer": "vscode",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/code/icon",
+  "id": "Ht0aUHi7ofh9Fbwh6m7jUN2pAy6kzBiu",
+  "ignore-validation": false,
+  "installed-size": 600801280,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://twitter.com/code"
+   ],
+   "website": [
+    "https://code.visualstudio.com/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/code_280.snap",
+  "name": "code",
+  "private": false,
+  "publisher": {
+   "display-name": "Visual Studio Code",
+   "id": "qXCsqdX95tRyVlJUKTKESXEAuNRPfJob",
+   "username": "vscode",
+   "validation": "verified"
+  },
+  "revision": "280",
+  "status": "installed",
+  "summary": "Code editing. Redefined.",
+  "title": "code",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "69047191",
+  "website": "https://code.visualstudio.com/"
+ },
+ {
+  "apps": [
+   {
+    "common-id": "code.desktop",
+    "desktop-file": "/var/lib/snapd/desktop/applications/code_code.desktop",
+    "name": "code",
+    "snap": "code"
+   },
+   {
+    "name": "url-handler",
+    "snap": "code"
+   }
+  ],
+  "base": "core20",
+  "channel": "latest/stable",
+  "common-ids": [
+   "code.desktop"
+  ],
+  "confinement": "classic",
+  "contact": "https://twitter.com/code",
+  "description": "Visual Studio Code is a new choice of tool that combines the\nsimplicity of a code editor with what developers need for the core\nedit-build-debug cycle.\n",
+  "developer": "vscode",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/code/icon",
+  "id": "Ht0aUHi7ofh9Fbwh6m7jUN2pAy6kzBiu",
+  "ignore-validation": false,
+  "install-date": "2026-11-23T06:28:22.491254621+06:00",
+  "installed-size": 607064064,
+  "jailmode": false,
+  "links": {
+   "contact": [
+    "https://twitter.com/code"
+   ],
+   "website": [
+    "https://code.visualstudio.com/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/code_281.snap",
+  "name": "code",
+  "private": false,
+  "publisher": {
+   "display-name": "Visual Studio Code",
+   "id": "qXCsqdX95tRyVlJUKTKESXEAuNRPfJob",
+   "username": "vscode",
+   "validation": "verified"
+  },
+  "revision": "281",
+  "status": "active",
+  "summary": "Code editing. Redefined.",
+  "title": "code",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "8a14f0cc",
+  "website": "https://code.visualstudio.com/"
+ },
+ {
+  "apps": [
+   {
+    "daemon": "simple",
+    "daemon-scope": "user",
+    "desktop-file": "/var/lib/snapd/desktop/applications/prompting-client_daemon.desktop",
+    "enabled": true,
+    "name": "daemon",
+    "snap": "prompting-client"
+   },
+   {
+    "name": "echo",
+    "snap": "prompting-client"
+   },
+   {
+    "name": "logging-level",
+    "snap": "prompting-client"
+   },
+   {
+    "name": "scripted",
+    "snap": "prompting-client"
+   }
+  ],
+  "base": "core24",
+  "channel": "1/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Use the prompting client together with the Security Center: https://snapcraft.io/desktop-security-center",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/prompting-client/icon",
+  "id": "aoc5lfC8aUd2VL8VpvynUJJhGXp5K6Dj",
+  "ignore-validation": false,
+  "install-date": "2026-09-22T05:02:26.3841192+06:00",
+  "installed-size": 19296256,
+  "jailmode": false,
+  "license": "GPL-3.0",
+  "links": {
+   "issues": [
+    "https://github.com/canonical/prompting-client/issues"
+   ],
+   "source": [
+    "https://github.com/canonical/prompting-client"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/prompting-client_228.snap",
+  "name": "prompting-client",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "228",
+  "status": "active",
+  "summary": "Control how apps access system resources in Ubuntu Desktop",
+  "title": "Prompting Client",
+  "tracking-channel": "1/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0+git.dd8c750"
+ },
+ {
+  "apps": [
+   {
+    "activators": [
+     {
+      "Active": false,
+      "Enabled": true,
+      "Name": "firmware-notifier",
+      "Type": "timer",
+      "active": false,
+      "enabled": true,
+      "name": "firmware-notifier",
+      "type": "timer"
+     }
+    ],
+    "daemon": "simple",
+    "daemon-scope": "user",
+    "enabled": true,
+    "name": "firmware-notifier",
+    "snap": "firmware-updater"
+   },
+   {
+    "desktop-file": "/var/lib/snapd/desktop/applications/firmware-updater_firmware-updater.desktop",
+    "name": "firmware-updater",
+    "snap": "firmware-updater"
+   },
+   {
+    "activators": [
+     {
+      "Active": true,
+      "Enabled": true,
+      "Name": "com.canonical.firmware_updater",
+      "Type": "dbus",
+      "active": true,
+      "enabled": true,
+      "name": "com.canonical.firmware_updater",
+      "type": "dbus"
+     }
+    ],
+    "daemon": "dbus",
+    "daemon-scope": "user",
+    "desktop-file": "/var/lib/snapd/desktop/applications/firmware-updater_firmware-updater-app.desktop",
+    "enabled": true,
+    "name": "firmware-updater-app",
+    "snap": "firmware-updater"
+   }
+  ],
+  "base": "core24",
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "https://github.com/canonical/firmware-updater/",
+  "description": "Update Firmware",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/firmware-updater/icon",
+  "id": "EI0D1KHjP8XiwMZKqSjuh6W8zvcowUVP",
+  "ignore-validation": false,
+  "install-date": "2026-10-15T00:13:36.220136154+06:00",
+  "installed-size": 13320192,
+  "jailmode": false,
+  "license": "GPL-3.0+",
+  "links": {
+   "contact": [
+    "https://github.com/canonical/firmware-updater/"
+   ],
+   "website": [
+    "https://github.com/canonical/firmware-updater/"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/firmware-updater_262.snap",
+  "name": "firmware-updater",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "262",
+  "status": "active",
+  "summary": "Firmware Updater",
+  "title": "firmware-updater",
+  "tracking-channel": "latest/stable",
+  "type": "app",
+  "version": "0+git.64c41a0",
+  "website": "https://github.com/canonical/firmware-updater/"
+ },
+ {
+  "channel": "stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Base snaps are a specific type of snap that include libraries and dependencies common to many applications. They provide a consistent and reliable execution environment for the snap packages that use them.\n\nThe core20 base snap provides a runtime environment based on Ubuntu 20.04 LTS (Focal Fossa).\n\nOther Ubuntu environment base snaps include:\n-   Core 18: <https://snapcraft.io/core18>\n-   Core 22: <https://snapcraft.io/core22> \n-   Core 24: <https://snapcraft.io/core24>\n\n**Using a base snap**\n\nBase snaps are installed automatically when a snap package requires them. Only one of each type of base snap is ever installed.\n\nManually removing a base snap may affect the stability of your system.\n\n**Building snaps with core20**\n\nSnap developers can use this base in their own snaps by adding the following to the snap's snapcraft.yaml:\n\n    base: core20\n\n**Additional Information**\n\nFor more details, and guidance on using base snaps, see our documentation: <https://snapcraft.io/docs/base-snaps>",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/core20/icon",
+  "id": "DLqre5XGLbDqg9jPtiAhRRjDuPVa5X1q",
+  "ignore-validation": false,
+  "installed-size": 66883584,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/snapcore/core20/issues"
+   ],
+   "source": [
+    "https://github.com/snapcore/core20"
+   ],
+   "website": [
+    "https://snapcraft.io"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/core20_2922.snap",
+  "name": "core20",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "2922",
+  "status": "installed",
+  "summary": "Snap runtime environment",
+  "title": "Core 20 base snap",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "20260901",
+  "website": "https://snapcraft.io"
+ },
+ {
+  "channel": "latest/stable",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Base snaps are a specific type of snap that include libraries and dependencies common to many applications. They provide a consistent and reliable execution environment for the snap packages that use them.\n\nThe core20 base snap provides a runtime environment based on Ubuntu 20.04 LTS (Focal Fossa).\n\nOther Ubuntu environment base snaps include:\n-   Core 18: <https://snapcraft.io/core18>\n-   Core 22: <https://snapcraft.io/core22> \n-   Core 24: <https://snapcraft.io/core24>\n\n**Using a base snap**\n\nBase snaps are installed automatically when a snap package requires them. Only one of each type of base snap is ever installed.\n\nManually removing a base snap may affect the stability of your system.\n\n**Building snaps with core20**\n\nSnap developers can use this base in their own snaps by adding the following to the snap's snapcraft.yaml:\n\n    base: core20\n\n**Additional Information**\n\nFor more details, and guidance on using base snaps, see our documentation: <https://snapcraft.io/docs/base-snaps>",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "icon": "/v2/icons/core20/icon",
+  "id": "DLqre5XGLbDqg9jPtiAhRRjDuPVa5X1q",
+  "ignore-validation": false,
+  "install-date": "2026-11-26T23:02:31.552389355+06:00",
+  "installed-size": 66895872,
+  "jailmode": false,
+  "links": {
+   "issues": [
+    "https://github.com/snapcore/core20/issues"
+   ],
+   "source": [
+    "https://github.com/snapcore/core20"
+   ],
+   "website": [
+    "https://snapcraft.io"
+   ]
+  },
+  "mounted-from": "/var/lib/snapd/snaps/core20_3015.snap",
+  "name": "core20",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "3015",
+  "status": "active",
+  "summary": "Snap runtime environment",
+  "title": "Core 20 base snap",
+  "tracking-channel": "latest/stable",
+  "type": "base",
+  "version": "20261023",
+  "website": "https://snapcraft.io"
+ },
+ {
+  "apps": [
+   {
+    "daemon": "simple",
+    "daemon-scope": "user",
+    "desktop-file": "/var/lib/snapd/desktop/applications/snapd-desktop-integration_snapd-desktop-integration.desktop",
+    "enabled": true,
+    "name": "snapd-desktop-integration",
+    "snap": "snapd-desktop-integration"
+   }
+  ],
+  "base": "core24",
+  "channel": "",
+  "confinement": "strict",
+  "contact": "",
+  "description": "Provides a user session daemon used to provide a bridge between\nthe user's session and snapd.  Used for things like automatic\ntheme installation.\n",
+  "developer": "canonical",
+  "devmode": false,
+  "grade": "stable",
+  "id": "IrwRHakqtzhFRHJOOPxKVPU0Kk7Erhcu",
+  "ignore-validation": false,
+  "install-date": "2026-08-26T11:35:05+06:00",
+  "installed-size": 847872,
+  "jailmode": false,
+  "mounted-from": "/var/lib/snapd/snaps/snapd-desktop-integration_391.snap",
+  "name": "snapd-desktop-integration",
+  "private": false,
+  "publisher": {
+   "display-name": "Canonical",
+   "id": "canonical",
+   "username": "canonical",
+   "validation": "verified"
+  },
+  "revision": "391",
+  "status": "active",
+  "summary": "Desktop Integration for snapd",
+  "tracking-channel": "latest/stable/ubuntu-26.04",
+  "type": "app",
+  "version": "0.9"
+ }
+]

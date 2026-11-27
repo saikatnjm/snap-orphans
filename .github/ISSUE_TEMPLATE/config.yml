@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem (it removed or would remove something protected)
+    url: https://github.com/saikatnjm/snap-orphans/security/advisories/new
+    about: Please report privately.

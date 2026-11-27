@@ -1,0 +1,387 @@
+{
+ "established": [],
+ "plugs": [
+  {
+   "attrs": {
+    "content": "gnome-42-2204",
+    "default-provider": "gnome-42-2204",
+    "target": "$SNAP/gnome-42-2204"
+   },
+   "connections": [
+    {
+     "slot": "gnome-42-2204",
+     "snap": "gnome-42-2204"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-42-2204",
+   "snap": "brave"
+  },
+  {
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-46-2404"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "snap-store"
+  },
+  {
+   "attrs": {
+    "content": "gnome-46-2404",
+    "default-provider": "gnome-46-2404",
+    "target": "$SNAP/gnome-46-2404"
+   },
+   "connections": [
+    {
+     "slot": "gnome-46-2404",
+     "snap": "gnome-46-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gnome-46-2404",
+   "snap": "firmware-updater"
+  },
+  {
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/gtk-3-themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "brave"
+  },
+  {
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/gtk-3-themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "vlc"
+  },
+  {
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/gtk-3-themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "snap-store"
+  },
+  {
+   "attrs": {
+    "content": "gtk-3-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/gtk-3-themes"
+   },
+   "connections": [
+    {
+     "slot": "gtk-3-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "gtk-3-themes",
+   "snap": "postman"
+  },
+  {
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/icon-themes"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "brave"
+  },
+  {
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/icon-themes"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "vlc"
+  },
+  {
+   "attrs": {
+    "content": "icon-themes",
+    "default-provider": "gtk-common-themes",
+    "target": "$SNAP/icon-themes"
+   },
+   "connections": [
+    {
+     "slot": "icon-themes",
+     "snap": "gtk-common-themes"
+    }
+   ],
+   "interface": "content",
+   "plug": "icon-themes",
+   "snap": "snap-store"
+  },
+  {
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "vlc"
+  },
+  {
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "snap-store"
+  },
+  {
+   "attrs": {
+    "content": "gpu-2404",
+    "default-provider": "mesa-2404",
+    "target": "$SNAP/gpu-2404"
+   },
+   "connections": [
+    {
+     "slot": "gpu-2404",
+     "snap": "mesa-2404"
+    }
+   ],
+   "interface": "content",
+   "plug": "gpu-2404",
+   "snap": "firmware-updater"
+  },
+  {
+   "attrs": {
+    "content": "kf6-core24-all",
+    "default-provider": "kf6-core24",
+    "target": "$SNAP/kf6-core24-all"
+   },
+   "connections": [
+    {
+     "slot": "kf6-core24-slot",
+     "snap": "kf6-core24"
+    }
+   ],
+   "interface": "content",
+   "plug": "kf6-core24-all",
+   "snap": "vlc"
+  }
+ ],
+ "slots": [
+  {
+   "attrs": {
+    "content": "gnome-42-2204"
+   },
+   "connections": [
+    {
+     "plug": "gnome-42-2204",
+     "snap": "brave"
+    }
+   ],
+   "interface": "content",
+   "slot": "gnome-42-2204",
+   "snap": "gnome-42-2204"
+  },
+  {
+   "attrs": {
+    "content": "gnome-46-2404"
+   },
+   "connections": [
+    {
+     "plug": "gnome-46-2404",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "gnome-46-2404",
+     "snap": "firmware-updater"
+    }
+   ],
+   "interface": "content",
+   "slot": "gnome-46-2404",
+   "snap": "gnome-46-2404"
+  },
+  {
+   "attrs": {
+    "content": "gtk-3-themes"
+   },
+   "connections": [
+    {
+     "plug": "gtk-3-themes",
+     "snap": "brave"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "vlc"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "gtk-3-themes",
+     "snap": "postman"
+    }
+   ],
+   "interface": "content",
+   "slot": "gtk-3-themes",
+   "snap": "gtk-common-themes"
+  },
+  {
+   "attrs": {
+    "content": "icon-themes"
+   },
+   "connections": [
+    {
+     "plug": "icon-themes",
+     "snap": "brave"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "vlc"
+    },
+    {
+     "plug": "icon-themes",
+     "snap": "snap-store"
+    }
+   ],
+   "interface": "content",
+   "slot": "icon-themes",
+   "snap": "gtk-common-themes"
+  },
+  {
+   "attrs": {
+    "content": "gpu-2404"
+   },
+   "connections": [
+    {
+     "plug": "gpu-2404",
+     "snap": "vlc"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "snap-store"
+    },
+    {
+     "plug": "gpu-2404",
+     "snap": "firmware-updater"
+    }
+   ],
+   "interface": "content",
+   "slot": "gpu-2404",
+   "snap": "mesa-2404"
+  },
+  {
+   "attrs": {
+    "content": "kf6-core24"
+   },
+   "interface": "content",
+   "slot": "kf6-core24",
+   "snap": "kf6-core24"
+  },
+  {
+   "attrs": {
+    "content": "kf6-core24-all"
+   },
+   "connections": [
+    {
+     "plug": "kf6-core24-all",
+     "snap": "vlc"
+    }
+   ],
+   "interface": "content",
+   "slot": "kf6-core24-slot",
+   "snap": "kf6-core24"
+  },
+  {
+   "attrs": {
+    "content": "gnome-3-28-1804"
+   },
+   "interface": "content",
+   "slot": "gnome-3-28-1804",
+   "snap": "gnome-3-28-1804"
+  },
+  {
+   "attrs": {
+    "content": "gaming-mesa-2404"
+   },
+   "interface": "content",
+   "slot": "gaming-mesa",
+   "snap": "gaming-graphics-core24"
+  },
+  {
+   "attrs": {
+    "content": "lxqt-support-core24"
+   },
+   "interface": "content",
+   "slot": "lxqt-support-core24",
+   "snap": "lxqt-support-core24"
+  },
+  {
+   "attrs": {
+    "content": "ffmpeg-2404"
+   },
+   "interface": "content",
+   "slot": "ffmpeg-2404",
+   "snap": "ffmpeg-2404"
+  }
+ ]
+}

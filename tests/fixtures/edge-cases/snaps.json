@@ -1,0 +1,222 @@
+[
+ {
+  "confinement": "strict",
+  "installed-size": 34000000,
+  "name": "snapd",
+  "revision": "100",
+  "status": "active",
+  "type": "snapd",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 4000,
+  "name": "bare",
+  "revision": "5",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 105000000,
+  "name": "core",
+  "revision": "17200",
+  "status": "active",
+  "type": "os",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 58200000,
+  "name": "core18",
+  "revision": "2855",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 66900000,
+  "name": "core20",
+  "revision": "2599",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "confinement": "strict",
+  "installed-size": 77600000,
+  "name": "core22",
+  "revision": "2045",
+  "status": "active",
+  "type": "base",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "legacy-app",
+    "snap": "legacy-app"
+   }
+  ],
+  "confinement": "strict",
+  "installed-size": 5000000,
+  "name": "legacy-app",
+  "revision": "3",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core18",
+  "confinement": "strict",
+  "installed-size": 164800000,
+  "name": "gnome-3-28-1804",
+  "revision": "198",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 20000000,
+  "name": "theme-pack",
+  "revision": "7",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 300000000,
+  "name": "wine-platform-runtime-core22",
+  "revision": "40",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "winegame",
+    "snap": "winegame"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 50000000,
+  "name": "winegame",
+  "revision": "2",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 900000000,
+  "name": "wine-platform-7-devel-core22",
+  "revision": "11",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "lutris-ish",
+    "snap": "lutris-ish"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 30000000,
+  "name": "lutris-ish",
+  "revision": "9",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "daemon": "simple",
+    "name": "printerd",
+    "snap": "printer-app"
+   },
+   {
+    "name": "lp",
+    "snap": "printer-app"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 53200000,
+  "name": "printer-app",
+  "revision": "77",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "ffmpeg",
+    "snap": "ffmpeg-2404"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 141600000,
+  "name": "ffmpeg-2404",
+  "revision": "86",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "oldapp",
+    "snap": "oldapp"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 40000000,
+  "name": "oldapp",
+  "revision": "5",
+  "status": "active",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "base": "core20",
+  "confinement": "strict",
+  "installed-size": 39000000,
+  "name": "oldapp",
+  "revision": "4",
+  "status": "installed",
+  "type": "app",
+  "version": "1.0"
+ },
+ {
+  "apps": [
+   {
+    "name": "sleepy",
+    "snap": "sleepy"
+   }
+  ],
+  "base": "core22",
+  "confinement": "strict",
+  "installed-size": 12000000,
+  "name": "sleepy",
+  "revision": "3",
+  "status": "installed",
+  "type": "app",
+  "version": "1.0"
+ }
+]

@@ -1,0 +1,190 @@
+{
+ "architecture": "amd64",
+ "build-id": "ca15cb2aa95ae7b8af0d38d5c4991ad3e6023d76",
+ "confinement": "strict",
+ "features": {
+  "apparmor-prompting": {
+   "enabled": false,
+   "supported": true
+  },
+  "check-disk-space-install": {
+   "enabled": false,
+   "supported": true
+  },
+  "check-disk-space-refresh": {
+   "enabled": false,
+   "supported": true
+  },
+  "check-disk-space-remove": {
+   "enabled": false,
+   "supported": true
+  },
+  "clustering": {
+   "enabled": false,
+   "supported": true
+  },
+  "confdb": {
+   "enabled": false,
+   "supported": true
+  },
+  "confdb-control": {
+   "enabled": false,
+   "supported": true
+  },
+  "content-compatibility-label": {
+   "enabled": false,
+   "supported": true
+  },
+  "gate-auto-refresh-hook": {
+   "enabled": false,
+   "supported": true
+  },
+  "hidden-snap-folder": {
+   "enabled": false,
+   "supported": true
+  },
+  "hotplug": {
+   "enabled": false,
+   "supported": true
+  },
+  "move-snap-home-dir": {
+   "enabled": false,
+   "supported": true
+  },
+  "parallel-instances": {
+   "enabled": false,
+   "supported": true
+  },
+  "refresh-app-awareness-ux": {
+   "enabled": true,
+   "supported": true
+  },
+  "remote-device-management": {
+   "enabled": false,
+   "supported": true
+  },
+  "seed-refresh": {
+   "enabled": false,
+   "supported": true
+  },
+  "snap-delta-format": {
+   "enabled": false,
+   "supported": true
+  },
+  "user-daemons": {
+   "enabled": false,
+   "supported": true
+  }
+ },
+ "kernel-version": "7.0.0-44-generic",
+ "locations": {
+  "snap-bin-dir": "/snap/bin",
+  "snap-mount-dir": "/snap"
+ },
+ "managed": false,
+ "on-classic": true,
+ "os-release": {
+  "id": "ubuntu",
+  "version-id": "26.04"
+ },
+ "refresh": {
+  "last": "2026-11-27T15:50:00+06:00",
+  "next": "2026-11-27T22:51:00+06:00",
+  "timer": "00:00~24:00/4"
+ },
+ "sandbox-features": {
+  "apparmor": [
+   "kernel:caps",
+   "kernel:dbus",
+   "kernel:domain",
+   "kernel:domain:attach_conditions",
+   "kernel:file",
+   "kernel:io_uring",
+   "kernel:ipc",
+   "kernel:mount",
+   "kernel:namespaces",
+   "kernel:network",
+   "kernel:network_v8",
+   "kernel:network_v9",
+   "kernel:network_v9_skb",
+   "kernel:policy",
+   "kernel:policy:notify",
+   "kernel:policy:notify:user:file",
+   "kernel:policy:notify:user:tags",
+   "kernel:policy:notify_versions",
+   "kernel:policy:permstable32:prompt",
+   "kernel:policy:unconfined_restrictions",
+   "kernel:policy:versions",
+   "kernel:ptrace",
+   "kernel:query",
+   "kernel:query:label",
+   "kernel:rlimit",
+   "kernel:signal",
+   "parser:allow-all",
+   "parser:cap-audit-read",
+   "parser:cap-bpf",
+   "parser:include-if-exists",
+   "parser:io-uring",
+   "parser:mqueue",
+   "parser:mqueue-posix",
+   "parser:prompt",
+   "parser:qipcrtr-socket",
+   "parser:unconfined",
+   "parser:unsafe",
+   "parser:userns",
+   "parser:xdp",
+   "policy:default",
+   "support-level:full"
+  ],
+  "configfiles": [
+   "mediated-configfiles"
+  ],
+  "confinement-options": [
+   "classic",
+   "devmode",
+   "strict"
+  ],
+  "dbus": [
+   "mediated-bus-access"
+  ],
+  "kmod": [
+   "mediated-modprobe"
+  ],
+  "ldconfig": [
+   "mediated-ldconfig"
+  ],
+  "mount": [
+   "layouts",
+   "mount-namespace",
+   "per-snap-persistency",
+   "per-snap-profiles",
+   "per-snap-updates",
+   "per-snap-user-profiles",
+   "stale-base-invalidation"
+  ],
+  "seccomp": [
+   "bpf-actlog",
+   "bpf-argument-filtering",
+   "kernel:allow",
+   "kernel:errno",
+   "kernel:kill_process",
+   "kernel:kill_thread",
+   "kernel:log",
+   "kernel:trace",
+   "kernel:trap",
+   "kernel:user_notif"
+  ],
+  "symlinks": [
+   "mediated-symlinks"
+  ],
+  "udev": [
+   "device-cgroup-v2",
+   "device-filtering",
+   "tagging"
+  ]
+ },
+ "series": "16",
+ "snapd-bin-from": "native-package",
+ "system-mode": "run",
+ "version": "2.78+ubuntu26.04"
+}

@@ -1,0 +1,32 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    # 22.04 still has Python 3.8 builds in setup-python.
+    runs-on: ubuntu-22.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.8", "3.10", "3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests -v
+      - run: python snap_orphans.py --fixtures tests/fixtures/before-cleanup
+      - run: python snap_orphans.py clean --fixtures tests/fixtures/edge-cases --yes
+
+  deb:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh packaging/build-deb.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-assets
+          path: dist/

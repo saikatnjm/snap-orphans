@@ -1,0 +1,14 @@
+{
+ "established": [],
+ "plugs": [],
+ "slots": [
+  {
+   "attrs": {
+    "content": "unused-runtime"
+   },
+   "interface": "content",
+   "slot": "unused-runtime",
+   "snap": "unused-runtime"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+name: Wrong detection
+description: snap-orphans proposed removing something it shouldn't, or missed something unused
+labels: ["detection"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! A wrong detection is the most important kind of bug here.
+        **Did you already remove something it proposed and an app broke?** `snap install NAME` brings it back.
+  - type: input
+    id: snap
+    attributes:
+      label: Which snap?
+      placeholder: e.g. gnome-42-2204
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - Proposed it, but it is still needed
+        - Missed it, but nothing uses it
+        - Size or age is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How do you know?
+      description: e.g. which app broke, or the output of `snap connections --all | grep NAME`
+  - type: textarea
+    id: json
+    attributes:
+      label: Output of `snap-orphans --json`
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Output of `snap version` and `snap-orphans --version`
+      render: text
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        Even better: run `snap-orphans report --record-fixtures snap-orphans-fixture`, zip the folder and attach it.
+        It lists your installed snaps and their connections (no personal files), so review it first.
